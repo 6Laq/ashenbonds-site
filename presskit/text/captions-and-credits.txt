@@ -1,0 +1,30 @@
+Ashen Bonds | Developer credit: narcomon
+
+Development screenshots
+
+castle-town.jpg (1920 × 1080) — A shinobi approaches the lantern-lit houses on a raid.
+mission-board.jpg (2559 × 1436) — The mission board shows the Kurogane Castle Town briefing.
+frozen-lake.jpg (2560 × 1440) — A fighter channels jutsu on the ice at Frozen Lake.
+hideout.jpg (2559 × 1439) — A flowering tree overlooks the paths through the hideout.
+technique-tree.jpg (2528 × 1422) — The technique tree shows the skills a ninja can learn.
+oboro-manor.jpg (2560 × 1440) — An aerial exchange inside Oboro Manor.
+character-editor.jpg (2556 × 1420) — The character editor displays clothing slots and color choices.
+woodland.jpg (1920 × 1080) — A ninja takes cover among the trees in a foggy raid.
+herbalist.jpg (2558 × 1439) — The herbalist’s shop lists medicine and supplies.
+canal.jpg (2560 × 1440) — A water technique erupts beside the canal during an arena fight.
+
+Artwork
+
+ashen-bonds-logo.png — Game logo, transparent background.
+eclipse-key-art.png — Illustrated key art. Two ninja duel on a bridge beneath an eclipse.
+sumibana.png — Sumibana clan emblem.
+kawasemi.png — Kawasemi clan emblem.
+inazuchi.png — Inazuchi clan emblem.
+sorahane.png — Sorahane clan emblem.
+roburesu.png — Roburesu clan emblem.
+shirotae.png — Shirotae clan emblem.
+
+Footage
+
+arena-exchange.gif — A three-second arena exchange from a development build. Silent loop.
+Game video linked from itch.io — https://www.youtube.com/watch?v=MYdzhqagtys

@@ -1,0 +1,15 @@
+Ashen Bonds
+
+Developer — narcomon
+Status — In development
+Platform — Web browser (HTML5)
+Price — Free to play on itch.io, with optional support
+Raid players — 1–4, solo or online co-op
+Genre — Ninja extraction action with a separate fighting arena
+
+Official domain — https://ashenbonds.tech/
+Player wiki — https://ashenbonds.tech/wiki/
+Press kit — https://ashenbonds.tech/presskit/
+Play — https://narcomon.itch.io/ashen-bonds
+Game video — https://www.youtube.com/watch?v=MYdzhqagtys
+Creator — https://narcomon.itch.io/

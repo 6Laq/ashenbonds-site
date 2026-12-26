@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PvP · Ashen Bonds wiki</title>
+<meta name="description" content="Explore arena rules, local and online modes, fighter choices and default PvP controls in Ashen Bonds.">
+<link rel="canonical" href="https://ashenbonds.tech/wiki/pvp.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="pvp.html">
+<header class="bar" id="bar"></header>
+<div class="hero" style="--pos:center 35%"><img src="img/pvp.webp" alt="Three Ashen Bonds fighters before an arena where two ninja duel under a red eclipse" width="1024" height="1536">
+ <div class="cap"><div class="wrap"><h1>PvP</h1><p>Pick a fighter or bring your own ninja, and fight the AI, friends on one screen, or players online.</p></div></div></div>
+<div class="find"><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><span class="none" id="none">Nothing matches.</span></div>
+<main>
+<section id="rules"><div class="wrap">
+ <h2>Rules</h2>
+ <p class="lead">Everyone fights with the same kit and health: no stamina, no loot and no weapons. The AI's difficulty runs from 1 to 8.</p>
+ <div class="big s"><div><b>2,000</b>health, in two bars</div><div><b>200</b>most a single blow can take</div><div><b>5</b>smoke steps (they come back)</div><div><b>10 · 3</b>ninja stars and health potions</div></div>
+</div></section>
+
+<section id="modes"><div class="wrap">
+ <h2>Modes</h2>
+ <div class="grid" id="mode-list" style="margin-top:18px"></div>
+</div></section>
+
+<section id="fight"><div class="wrap split">
+ <div>
+  <h2>How a fight works</h2>
+  <div class="grid" id="fight-list" style="margin-top:18px;grid-template-columns:minmax(0,1fr)"></div>
+ </div>
+ <img src="img/pvp-ink.webp" alt="Ink drawing of three Ashen Bonds fighters before the arena" loading="lazy" width="1024" height="1536">
+</div></section>
+
+<section id="controls"><div class="wrap">
+ <h2>Controls</h2>
+ <p class="lead">These are the default bindings. Open <b>Settings → Control guide</b> in the game to see your own keyboard and controller bindings. For raids, see the <a href="start.html#controls">raid controls</a>.</p>
+ <h3>Moving and dodging</h3>
+ <p class="s">The camera follows the fight by itself.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Move</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td><kbd>Left stick</kbd></td></tr>
+  <tr class="s"><td>Walk or jog</td><td><kbd>Caps</kbd> switches</td><td>Push <kbd>Left stick</kbd> a little to walk, further to jog</td></tr>
+  <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift / R-Shift</kbd></td><td><kbd>L3</kbd> switches it on, until you stop</td></tr>
+  <tr class="s"><td>Sprint without holding</td><td>Controller only</td><td><kbd>L3</kbd>, or your own button <kbd>Not bound</kbd></td></tr>
+  <tr class="s"><td>Jump (again in the air: double jump)</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Side dash</td><td><kbd>Space</kbd>, then <kbd>Space</kbd> again and hold, pushing to a side</td><td><kbd>A</kbd>, then <kbd>A</kbd> again and hold, <kbd>Left stick</kbd> to a side</td></tr>
+  <tr class="s"><td>Back hop</td><td>The same, pushing away from them</td><td>The same, <kbd>Left stick</kbd> away from them</td></tr>
+  <tr class="s"><td>Ninja Move (shakes off a homing jutsu)</td><td>The same, pushing toward them</td><td>The same, <kbd>Left stick</kbd> toward them</td></tr>
+  <tr class="s"><td>Crouch (under high blows)</td><td>Hold <kbd>C</kbd></td><td>Hold <kbd>RT</kbd></td></tr>
+  <tr class="s"><td>Lock on (Free for All and 2 v 2: again for the next fighter)</td><td><kbd>Middle click / F</kbd></td><td><kbd>R3</kbd></td></tr>
+  <tr class="s"><td>Switch target (locked on)</td><td><kbd>Wheel ↑</kbd> <kbd>Wheel ↓</kbd></td><td><kbd>D-pad ←</kbd> <kbd>D-pad →</kbd></td></tr>
+ </tbody></table>
+ <h3>Attacking</h3>
+ <p class="s">Every string of your fighting type is in the Move List: open the menu during a match.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Punch (P)</td><td><kbd>Left click / J</kbd></td><td><kbd>X</kbd></td></tr>
+  <tr class="s"><td>Kick (K)</td><td><kbd>Right click / K</kbd></td><td><kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Low punch or kick</td><td><kbd>S</kbd> + <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd>; or while crouched</td><td><kbd>Left stick ↓</kbd> + <kbd>X</kbd> or <kbd>Y</kbd>; or while crouched</td></tr>
+  <tr class="s"><td>High punch</td><td><kbd>W</kbd> + <kbd>Left click / J</kbd></td><td><kbd>Left stick ↑</kbd> + <kbd>X</kbd></td></tr>
+  <tr class="s"><td>Up launcher (uses chakra)</td><td><kbd>W</kbd> + <kbd>Right click / K</kbd></td><td><kbd>Left stick ↑</kbd> + <kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Launcher, after a blow lands (uses chakra)</td><td><kbd>Left click / J</kbd> + <kbd>Right click / K</kbd> together</td><td><kbd>X</kbd> + <kbd>Y</kbd> together</td></tr>
+  <tr class="s"><td>Charged blow (full: breaks a guard)</td><td>Hold <kbd>Right click / K</kbd> or <kbd>B</kbd>, let go; <kbd>Q / L</kbd> calls it off</td><td>Hold <kbd>Y</kbd> or <kbd>RB</kbd>, let go; <kbd>LB</kbd> calls it off</td></tr>
+  <tr class="s"><td>Grab (beats a guard)</td><td><kbd>Q / L</kbd> + <kbd>Left click / J</kbd> up close</td><td><kbd>LB</kbd> + <kbd>X</kbd> up close</td></tr>
+  <tr class="s"><td>Go after someone you blew away</td><td><kbd>Left click / J</kbd> while PURSUE shows</td><td><kbd>X</kbd> while PURSUE shows</td></tr>
+ </tbody></table>
+ <h3>Guarding</h3>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Guard (middle and high blows)</td><td>Hold <kbd>Q / L</kbd></td><td>Hold <kbd>LB</kbd></td></tr>
+  <tr class="s"><td>Low guard (middle and low blows)</td><td>Hold <kbd>Q / L</kbd>, then <kbd>S</kbd></td><td>Hold <kbd>LB</kbd>, then <kbd>Left stick ↓</kbd></td></tr>
+  <tr class="s"><td>Smoke step, while you are being hit (5 charges)</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
+  <tr class="s"><td>Break-fall, as you land from a knock-away</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
+  <tr class="s"><td>Escape a grab</td><td><kbd>Left click / J</kbd> at once</td><td><kbd>X</kbd> at once</td></tr>
+ </tbody></table>
+ <h3>Ninja star and jutsu</h3>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Ninja star (hold to charge it)</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>Jutsu ender, after a blow lands</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>First jutsu</td><td>Hold <kbd>Z</kbd> + <kbd>Left click / J</kbd></td><td>Hold <kbd>LT</kbd> + <kbd>X</kbd></td></tr>
+  <tr class="s"><td>Second jutsu</td><td>Hold <kbd>Z</kbd> + <kbd>Right click / K</kbd></td><td>Hold <kbd>LT</kbd> + <kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Dragon, under half health</td><td>Hold <kbd>Z</kbd> + <kbd>C</kbd>; let go of <kbd>Z</kbd> to loose it</td><td>Hold <kbd>LT</kbd> + <kbd>B</kbd>; let go of <kbd>LT</kbd> to loose it</td></tr>
+  <tr class="s"><td>Charge chakra</td><td>Hold <kbd>Z</kbd>, standing still</td><td>Hold <kbd>LT</kbd>, standing still</td></tr>
+ </tbody></table>
+ <h3>Clashes and duels</h3>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Clash and rush: press the button shown</td><td><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></td><td><kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd>, or <kbd>D-pad ←</kbd> <kbd>D-pad ↑</kbd> <kbd>D-pad →</kbd> <kbd>D-pad ↓</kbd></td></tr>
+  <tr class="s"><td>Smoke Duel: press the button shown as its halves meet</td><td><kbd>Left click / J</kbd> or <kbd>Right click / K</kbd></td><td><kbd>X</kbd> or <kbd>Y</kbd></td></tr>
+ </tbody></table>
+ <h3>The match</h3>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Skip an opening or a cutscene</td><td><kbd>Space</kbd> or <kbd>Left click / J</kbd></td><td><kbd>A</kbd> or <kbd>X</kbd></td></tr>
+  <tr class="s"><td>Pause: move list, settings, leave</td><td><kbd>Tab</kbd></td><td><kbd>Start</kbd></td></tr>
+  <tr class="s"><td>After it: the same match again, or Arcade’s next fight</td><td><kbd>Enter</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>After it: choose fighters</td><td><kbd>C</kbd></td><td><kbd>X</kbd></td></tr>
+  <tr class="s"><td>After it: leave</td><td><kbd>Esc</kbd> or <kbd>Backspace</kbd></td><td><kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Sound on or off</td><td><kbd>M</kbd></td><td>Keyboard only; volumes are in Settings, Audio</td></tr>
+  <tr class="s"><td>Debug window: compact, full, off</td><td><kbd>F3</kbd> or <kbd>`</kbd></td><td>Keyboard only; also in Settings, Graphics</td></tr>
+ </tbody></table>
+ <h3>Training room</h3>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Both back to your marks</td><td><kbd>R</kbd></td><td><kbd>Back</kbd></td></tr>
+  <tr class="s"><td>Partner stands still, or fights back</td><td><kbd>Tab</kbd>, then CPU Settings</td><td><kbd>D-pad ↑</kbd></td></tr>
+  <tr class="s"><td>Chakra infinite, or as in a match</td><td><kbd>Tab</kbd>, then CPU Settings</td><td><kbd>D-pad ↓</kbd></td></tr>
+ </tbody></table>
+ <h3>Player 2 on the same screen</h3>
+ <p class="s">On one keyboard and a controller, or two controllers. Whatever isn’t here is as for player 1.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Join, in the PvP menus</td><td>Press any key, then <kbd>Enter</kbd></td><td>Press any button, then <kbd>A</kbd></td></tr>
+  <tr class="s"><td>Dodge (a smoke step while being hit)</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift</kbd></td><td>Hold <kbd>RB</kbd> or <kbd>L3</kbd></td></tr>
+  <tr class="s"><td>Dragon, under half health</td><td><kbd>Z</kbd> + <kbd>Space</kbd></td><td><kbd>LT</kbd> + <kbd>A</kbd></td></tr>
+  <tr class="s"><td>Clash buttons</td><td><kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd></td><td><kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd></td></tr>
+ </tbody></table>
+</div></section>
+
+<section id="arenas"><div class="wrap">
+ <h2>Arenas</h2>
+ <div class="grid" id="arena-list" style="margin-top:18px"></div>
+</div></section>
+
+<section id="fighters"><div class="wrap">
+ <h2>Fighters</h2>
+ <p class="lead">Choose from 20 named fighters, including the six clan masters, or bring your own ninja. Each has two jutsu and a dragon; their element is their dragon's.</p>
+ <div class="grid" id="fighter-list"></div>
+</div></section>
+</main>
+<footer id="foot"></footer>
+<script src="site.js"></script>
+<script>
+{
+const { put, esc, cards } = W;
+put('mode-list', cards([
+  ['1 v 1', 'You against one fighter, round after round. Best of 1, 3 or 5.'],
+  ['2 v 2', 'You and a partner against two. A round ends when one side is all down.'],
+  ['King of the Hill', 'Five fighters, two in the ring at a time. The winner stays with a quarter of their health back; the loser goes to the back of the line.'],
+  ['League', 'Four fighters, everyone fights everyone once, 3 points a win.'],
+  ['Free for All', 'Six fighters, everyone for themselves. Back in 3 s after a KO; first to 5, 10 or 15 KOs wins.'],
+  ['Arcade', 'Climb the tower: one fighter after another, best of three, harder each stage, a clan master at the top. Lose once and it’s over. Easy to Master.'],
+  ['Survival', 'Endless 1 v 1: one round per fighter, your health carried over. How far can you go?'],
+  ['Survival 2 v 2', 'Survival with a partner (a friend or the AI) against two at a time.'],
+  ['Training', 'A partner who never goes down: health comes back, chakra and smoke steps stay full. Includes a seven-lesson PvP tutorial.'],
+]));
+put('fight-list', [
+  ['Smoke step', 'Your escape: vanish out of a beating in a puff of smoke. You have five, and they come back on a cooldown. Stepping out of a combo also heals some of what it took.'],
+  ['Chakra and jutsu', 'Stand still and hold <kbd>Z</kbd> or <kbd>LT</kbd> to charge chakra. Every fighter has two jutsu, and a dragon that only opens up once you’re below half health. Nobody starts a round with a jutsu ready.'],
+  ['Smoke Duel', 'Catch a foe in the air and it becomes a duel of reflexes: wait for the punch or kick cue to close, and press it the instant it says NOW. Too early and you’re out of that round.'],
+  ['Ninja Rush', 'Win a clash and you get a burst of punches and kicks on your foe.'],
+  ['Combos and executions', 'Taking a hit breaks your combo string. Executions never kill; they take 20% of max health.'],
+  ['Rounds', 'No round clock: a round ends on a KO. Buffs, debuffs and chakra are cleared every round.'],
+].map(([t, p]) => `<div class="card s"><h4>${esc(t)}</h4><p>${p}</p></div>`).join(''));
+put('arena-list', cards([
+  ['Harbor Quay', 'A flat quay by the water. Run on walls and water.'],
+  ['Lantern Canal', 'A canal-side alley in the Lantern Quarter.'],
+  ['Oboro Manor', 'Three storeys seen through an open front. Floorboards break under heavy blows and drop you a level; the inner walls break too.'],
+  ["Founders' Falls", 'A pool between two great statues, with a shelf across the falls. A heavy blow there knocks you over the falls.'],
+  ['Frozen Lake', 'The ice of Shirayuki pass.'],
+  ['Shrine Grounds', 'The big arena for Free for All.'],
+  ['Training Room', 'The open floor for practice and the tutorial.'],
+]));
+const EL = { fire: ['Fire', '#d6452f'], water: ['Water', '#1aa6b7'], thunder: ['Lightning', '#8a5cd6'], wind: ['Wind', '#2f9e78'] };
+const F = [["Kagari", "篝", "fire"], ["Enji", "炎", "fire"], ["Mizuha", "水", "water"], ["Shizuku", "雫", "water"], ["Namiji", "波", "water"], ["Ganryu", "岩", "water"], ["Raiku", "雷", "thunder"], ["Inazu", "稲", "thunder"], ["Fuuka", "風", "wind"], ["Kazane", "颯", "wind"], ["Arashi", "嵐", "wind"], ["Tsumugi", "紡", "fire"], ["Yoshiro", "吉", "water"], ["Enma", "閻", "fire"], ["Ember Master", "炭", "fire"], ["River Master", "翠", "water"], ["Hammer Master", "雷", "thunder"], ["Sky Master", "羽", "wind"], ["Night Master", "盗", "wind"], ["Cloth Master", "白", "water"]];
+put('fighter-list', F.map(([n, k, e]) => `<div class="card s" style="--c:${EL[e][1]};padding:14px"><span class="k" style="font-size:34px" aria-hidden="true">${k}</span><h4>${esc(n)}</h4><span class="tag">${EL[e][0]} dragon</span></div>`).join('') +
+  '<div class="card s"><h4>Your ninja</h4><p>Bring your own ninja, in your own look, with the jutsu you’ve slotted.</p></div>');
+}
+</script>
+</body>
+</html>
