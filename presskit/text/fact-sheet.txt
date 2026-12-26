@@ -5,6 +5,7 @@ Status — In development
 Platform — Web browser (HTML5)
 Price — Free to play on itch.io, with optional support
 Raid players — 1–4, solo or online co-op
+Controls — Keyboard and mouse, or a controller (fully supported). Not playable on phones.
 Genre — Ninja extraction action with a separate fighting arena
 
 Official domain — https://ashenbonds.tech/
@@ -13,3 +14,5 @@ Press kit — https://ashenbonds.tech/presskit/
 Play — https://narcomon.itch.io/ashen-bonds
 Game video — https://www.youtube.com/watch?v=MYdzhqagtys
 Creator — https://narcomon.itch.io/
+Discord — https://discord.gg/Ks4A8BA3U
+X — https://x.com/RetrobornDev
