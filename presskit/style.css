@@ -61,3 +61,8 @@ footer { padding-block: 1.5rem; color: var(--muted) }
   .columns section + section { border-top: 1px solid var(--line) }
   .marks { grid-template-columns: repeat(2,minmax(0,1fr)) }
 }
+
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.social{display:inline-flex;gap:6px}
+.social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:6px}
+.social a:hover{background:#ffffff1a}
