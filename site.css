@@ -46,3 +46,25 @@ a.card:hover { border-color: var(--gold); color: var(--ink) }
   .clans, .facts { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   header nav .hide-s { display: none }
 }
+header nav a[aria-current] { color: white; text-decoration-color: var(--gold) }
+.list-page .top { padding-bottom: 0 }
+.list-page section { padding-block: 1.8rem }
+.list-page section > h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); border-left: 4px solid var(--c, var(--gold)); padding-left: .7rem }
+.people { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .9rem }
+.person { padding: 0 0 .8rem; overflow: hidden; text-align: center; border-top: 3px solid var(--c) }
+.person img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; margin-bottom: .7rem }
+.person h3 { font-size: 1.1rem; color: var(--ink); margin: 0 }
+.person h3 span, .region h2 span { color: var(--muted); font-size: .8em; font-weight: normal; margin-left: .3em }
+.region { display: grid; grid-template-columns: 3fr 2fr; gap: clamp(1.2rem, 3vw, 2.5rem); align-items: center; border-top: 1px solid var(--line) }
+.region img { display: block; width: 100%; height: auto; border-radius: .25rem }
+.region h2 { border: 0 !important; padding: 0 !important }
+.boss { color: var(--gold); font-weight: 700 }
+.list-page .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.faq section h2 { border: 0; padding: 0; font-size: 1.5rem; margin: 2rem 0 .5rem; letter-spacing: -.02em }
+.faq section h2:first-child { margin-top: 0 }
+.list-page .again { border-top: 1px solid var(--line); padding-top: 2.5rem }
+@media (max-width: 1000px) { .people { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
+@media (max-width: 800px) { .region { grid-template-columns: 1fr } }
+@media (max-width: 600px) { .people { grid-template-columns: repeat(2, minmax(0, 1fr)) } .list-page .gallery { grid-template-columns: 1fr } }
+.list-page .again h2 { border: 0; padding: 0 }
+.region h2 span { display: inline-block; white-space: nowrap }
