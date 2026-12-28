@@ -6,7 +6,7 @@ Ashen Bonds is a browser-based ninja extraction game. Raid a castle town alone o
 
 Long description
 
-A raid in Ashen Bonds begins at the hideout. Choose your gear, take a contract from the mission board and head into one of eight regions. In Kurogane, guards patrol the road to the castle. At the Yokai Festival, the spirits wake at nightfall and the guides who can get you out begin to leave.
+A raid in Ashen Bonds begins at the hideout. Choose your gear, take a contract from the mission board and head out from the country map. In Kurogane, guards patrol the road to the castle. At the Yokai Festival, the spirits wake at nightfall and the guides who can get you out begin to leave.
 
 Climb for a better view, close in quietly or sign a sequence of hand seals to cast a technique. Each of the six clans teaches its own jutsu. Extract and you can stash what you found, trade with the herbalist or prepare a new loadout. Fall in the raid and you risk losing the gear you carried in.
 
@@ -14,9 +14,9 @@ The arena offers a different fight. Bring your custom ninja or choose a named fi
 
 Features
 
-• Enter eight raid regions solo or in squads of up to four.
+• Raid the provinces of a painted country map solo or in squads of up to four.
 • Sign jutsu with directional hand seals and learn techniques from six clan masters.
 • Run up walls, hang from ledges and approach guards from above.
 • Bring recovered gear back to a persistent hideout to stash, trade or equip for the next raid.
 • Fight the Nine-Tailed Fox at the Yokai Festival as the night closes in.
-• Start with 12 arena fighters and unlock up to 86 through the story, or bring your own ninja into PvP.
+• Start with 12 arena fighters, meet more as the story opens, or bring your own ninja into PvP.

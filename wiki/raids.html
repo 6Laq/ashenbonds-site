@@ -4,20 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raids and enemies · Ashen Bonds wiki</title>
-<meta name="description" content="Scout eight raid regions, find out which bosses guard them and learn how to get out with your loot.">
+<meta name="description" content="Scout the raid maps, find out which bosses guard them and learn how to get out with your loot.">
 <link rel="canonical" href="https://ashenbonds.tech/wiki/raids.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="raids.html">
 <header class="bar" id="bar"></header>
 <div class="hero" style="--pos:center 45%"><img src="img/raids.webp" alt="Ink drawing of the clan masters facing each other under an eclipse over a castle and a duel on a bridge" width="1545" height="1018">
- <div class="cap"><div class="wrap"><h1>Raids and enemies</h1><p>Eight raid maps, each with its own boss and a labyrinth of catacombs underneath.</p></div></div></div>
+ <div class="cap"><div class="wrap"><h1>Raids and enemies</h1><p>Raid maps, each with its own boss and a labyrinth of catacombs underneath.</p></div></div></div>
 <div class="find"><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><span class="none" id="none">Nothing matches.</span></div>
 <main>
 <section id="maps"><div class="wrap">
  <h2>Raid maps</h2>
- <p class="lead">Raids last about 15 minutes. Nights are cold and dark, and maps can roll variations such as Blood Moon, Evacuation or the Monkey King.</p>
+ <p class="lead">A raid runs through two days and two nights and ends after 30 minutes: be out by then. Maps can roll variations such as Blood Moon, Evacuation or the Monkey King. You start with Kurogane castle town, and the story opens the rest. See where they lie on the <a href="../world/index.html">country map</a>.</p>
  <div class="grid" id="map-list"></div>
+ <div id="arc-maps" hidden>
+  <h3>Story arc maps</h3>
+  <p class="lead">From chapter 4 on, each story arc begins with a quest. Take the quest and the arc’s own map opens. Until then it stays under the clouds on the country map.</p>
+  <div class="grid" id="arc-map-list"></div>
+ </div>
 </div></section>
 
 <section id="tips"><div class="wrap">
@@ -42,9 +47,11 @@
 </main>
 <footer id="foot"></footer>
 <script src="site.js"></script>
+<script src="arcs.js"></script>
 <script>
 {
 const { put, esc, hp, cards } = W;
+const ARC = window.ARCS;
 const maps = [
   ['Kurogane castle town', '黒鉄藩', 'Guards hold the post town on the highway, the Oni-dani gorge and Kurogane castle.', 'Kurogane Warlord'],
   ['Shirayuki pass', '白雪峠', 'The frozen Kagami pond, a mountain post town and the Yamagami shrine on the summit. The ice is slippery.', 'Shirayuki Frost Oni'],
@@ -56,13 +63,18 @@ const maps = [
   ['The Yokai Festival', '', 'A festival town in rings round the fox’s tower. By day it sleeps; at nightfall the yokai wake and the guides start leaving one by one.', 'Nine-Tailed Fox'],
 ];
 put('map-list', maps.map((m) => `<div class="card s">${m[1] ? `<span class="k" style="font-size:20px" aria-hidden="true">${m[1]}</span>` : ''}<h4>${esc(m[0])}</h4><p>${esc(m[2])}</p><p><span class="tag">Boss: ${esc(m[3])}</span></p></div>`).join(''));
+if (ARC) {
+  document.getElementById('arc-maps').hidden = false;
+  put('arc-map-list', ARC.maps.map((m) => `<div class="card s"><h4>${esc(m.name)}</h4><p>${esc(m.text)}</p><p><span class="tag">Boss: ${esc(m.boss)}</span><span class="tag">${esc(m.arc)}, chapter ${m.chapter}</span><span class="tag">${esc(m.province)}</span></p></div>`).join(''));
+}
 put('tip-list', cards([
-  ['The Eclipse Oni', 'The game’s toughest foe (10,000 health) rises in each map’s open arena, such as Hyakki-ga-hara on the castle-town map. Bring a squad.'],
-  ['Yomi-no-ana', 'The catacombs under every map, guarded by the Labyrinth Warden. Stairs lead down from each map.'],
-  ['Hiding', 'Tall grass hides you. Crouched on a tree branch you can’t be seen from below; enemies at your own height still spot you.'],
+  ['The Eclipse Oni', 'The game’s toughest foe (10,000 health) comes on day 3, about 23 minutes in, on every map but the Lantern Quarter and the Yokai Festival. Nothing marks the spot beforehand: the ground shakes, then it breaks in and a ring of pillars rises round it. Bring a squad.'],
+  ['Yomi-no-ana', 'The catacombs under every map, guarded by the Labyrinth Warden or a keeper of the map’s own. Stairs lead down from each map.'],
+  ['Hiding', 'Tall grass hides you. Crouched on a tree branch you can’t be seen from below; enemies at your own height still spot you. Crouch and push into a wall or crate to put your back to it.'],
   ['Night', 'Nights bring the cold and more dangerous patrols. They give up on you only once you hide in grass or a smoke bomb.'],
+  ['Guards in a solo raid', 'They hear noise and come to look, search for you after they lose you, call out to each other and notice when one of them is missing. Take enough of them and the rest lose heart.'],
 ]));
-put('boss-list', hp([['The Eclipse Oni', 10000, 'any map’s arena'], ['Nine-Tailed Fox', 10000, 'Yokai Festival, two stages'], ['Wukong, the Monkey King', 5850, 'Monkey King variation'], ['Kurogane Warlord', 5250, 'castle town'], ['Wakō Captain', 5000, 'harbor'], ['Takemori Ronin', 4750, 'bamboo grove'], ['Drum Oni', 4150, 'Yokai Festival'], ['Kabuki Master', 4150, 'Lantern Quarter'], ['Labyrinth Warden', 3900, 'catacombs'], ['Gokumon Warden', 2650, 'prison'], ['Hinoyama Ember Oni', 1950, 'hot springs'], ['Shirayuki Frost Oni', 1800, 'mountain pass']], true));
+put('boss-list', hp([...(ARC ? ARC.bosses.filter(([n]) => !/^(Drum Oni|Wukong)/.test(n)) : []), ['The Eclipse Oni', 10000, 'day 3'], ['Nine-Tailed Fox', 10000, 'Yokai Festival, two stages'], ['Wukong, the Monkey King', 5850, ARC ? 'Monkey King variation, Peach Cloud Mountain' : 'Monkey King variation'], ['Kurogane Warlord', 5250, 'castle town'], ['Wakō Captain', 5000, 'harbor'], ['Takemori Ronin', 4750, 'bamboo grove'], ['Drum Oni', 4150, ARC ? 'Yokai Festival, The Drum Below' : 'Yokai Festival'], ['Kabuki Master', 4150, 'Lantern Quarter'], ['Labyrinth Warden', 3900, 'catacombs'], ['Gokumon Warden', 2650, 'prison'], ['Hinoyama Ember Oni', 1950, 'hot springs'], ['Shirayuki Frost Oni', 1800, 'mountain pass']].sort((a, b) => b[1] - a[1]), true));
 put('humans', hp([['Necromancer', 1200], ['Iron Marshal', 890], ['Anchor Bruiser', 780], ['Gate Captain', 665], ['Sohei Monk', 585], ['Shrine Guard', 555], ['Brute', 500], ['Elite Archer', 500], ['Yari Sentinel', 500], ['Standard-Bearer', 500], ['Tidewatch Captain', 500], ['Pine Ambusher', 410], ['Stormcrag Archer', 355], ['Snow Stalker', 300], ['Rival Ninja', 280], ['Reed Archer', 245], ['Guard', 190], ['Assassin', 170], ['Archer', 150]]));
 put('yokai', hp([['Thunder Nue', 1200], ['Tengu Elder', 1050], ['Oni', 815], ['Hannya', 780], ['Crimson Onmoraki', 720], ['Nue', 665], ['White Ape Sage', 665], ['Three-Tail War Guard', 610], ['Six-Eared Shadow', 555], ['Karasu-tengu', 525], ['Ash Nue', 500], ['Four-Tail Hexblade', 500], ['White Tengu', 490], ['Onmoraki', 450], ['Two-Tail Mistcaller', 410], ['Shadow Clone', 410, 'the Fox’s copies'], ['One-Tail Scout', 340], ['Vine Skulker', 320], ['Pale Onmoraki', 300], ['Peach Scout', 280]]));
 put('beasts', hp([['Brown bear', 965], ['Loot goblin', 720, 'runs; catch it for loot'], ['Wild boar', 500], ['Ghoul', 500], ['Cave spider', 300], ['Wraith', 260], ['Wolf', 205]]));

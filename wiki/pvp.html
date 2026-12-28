@@ -16,8 +16,8 @@
 <main>
 <section id="rules"><div class="wrap">
  <h2>Rules</h2>
- <p class="lead">Everyone fights with the same kit and health: no stamina, no loot and no weapons. The AI's difficulty runs from 1 to 8.</p>
- <div class="big s"><div><b>2,000</b>health, in two bars</div><div><b>200</b>most a single blow can take</div><div><b>5</b>smoke steps (they come back)</div><div><b>10 · 3</b>ninja stars and health potions</div></div>
+ <p class="lead">Everyone fights with the same kit and health: no stamina, no loot, no weapons and no potions. The AI's difficulty runs from 1 to 8.</p>
+ <div class="big s"><div><b>2,000</b>health, in two bars: each bar is a round</div><div><b>200</b>most a single blow can take</div><div><b>3</b>smoke steps (they come back)</div><div><b>∞</b>ninja stars</div></div>
 </div></section>
 
 <section id="modes"><div class="wrap">
@@ -68,7 +68,7 @@
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Guard (middle and high blows)</td><td>Hold <kbd>Q / L</kbd></td><td>Hold <kbd>LB</kbd></td></tr>
   <tr class="s"><td>Low guard (middle and low blows)</td><td>Hold <kbd>Q / L</kbd>, then <kbd>S</kbd></td><td>Hold <kbd>LB</kbd>, then <kbd>Left stick ↓</kbd></td></tr>
-  <tr class="s"><td>Smoke step, while you are being hit (5 charges)</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
+  <tr class="s"><td>Smoke step, while you are being hit (3 charges)</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
   <tr class="s"><td>Break-fall, as you land from a knock-away</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
   <tr class="s"><td>Escape a grab</td><td><kbd>Left click / J</kbd> at once</td><td><kbd>X</kbd> at once</td></tr>
  </tbody></table>
@@ -76,9 +76,10 @@
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Ninja star (hold to charge it)</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
   <tr class="s"><td>Jutsu ender, after a blow lands</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>Super Attack (last health bar, full chakra)</td><td><kbd>E</kbd> as the last blow of a string lands</td><td><kbd>B</kbd> as the last blow of a string lands</td></tr>
   <tr class="s"><td>First jutsu</td><td>Hold <kbd>Z</kbd> + <kbd>Left click / J</kbd></td><td>Hold <kbd>LT</kbd> + <kbd>X</kbd></td></tr>
   <tr class="s"><td>Second jutsu</td><td>Hold <kbd>Z</kbd> + <kbd>Right click / K</kbd></td><td>Hold <kbd>LT</kbd> + <kbd>Y</kbd></td></tr>
-  <tr class="s"><td>Dragon, under half health</td><td>Hold <kbd>Z</kbd> + <kbd>C</kbd>; let go of <kbd>Z</kbd> to loose it</td><td>Hold <kbd>LT</kbd> + <kbd>B</kbd>; let go of <kbd>LT</kbd> to loose it</td></tr>
+  <tr class="s"><td>Dragon, on your last health bar</td><td>Hold <kbd>Z</kbd> + <kbd>C</kbd>; let go of <kbd>Z</kbd> to loose it</td><td>Hold <kbd>LT</kbd> + <kbd>B</kbd>; let go of <kbd>LT</kbd> to loose it</td></tr>
   <tr class="s"><td>Charge chakra</td><td>Hold <kbd>Z</kbd>, standing still</td><td>Hold <kbd>LT</kbd>, standing still</td></tr>
  </tbody></table>
  <h3>Clashes and duels</h3>
@@ -108,7 +109,7 @@
   <tr class="s"><td>Join, in the PvP menus</td><td>Press any key, then <kbd>Enter</kbd></td><td>Press any button, then <kbd>A</kbd></td></tr>
   <tr class="s"><td>Dodge (a smoke step while being hit)</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
   <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift</kbd></td><td>Hold <kbd>RB</kbd> or <kbd>L3</kbd></td></tr>
-  <tr class="s"><td>Dragon, under half health</td><td><kbd>Z</kbd> + <kbd>Space</kbd></td><td><kbd>LT</kbd> + <kbd>A</kbd></td></tr>
+  <tr class="s"><td>Dragon, on your last health bar</td><td><kbd>Z</kbd> + <kbd>Space</kbd></td><td><kbd>LT</kbd> + <kbd>A</kbd></td></tr>
   <tr class="s"><td>Clash buttons</td><td><kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd></td><td><kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd></td></tr>
  </tbody></table>
 </div></section>
@@ -120,33 +121,35 @@
 
 <section id="fighters"><div class="wrap">
  <h2>Fighters</h2>
- <p class="lead">Start with 12 fighters and unlock more as you clear the story, up to 86, or bring your own ninja. The six clan masters, Yoshiro and Enma are free to everyone. Each has two jutsu and a dragon; their element is their dragon's.</p>
+ <p class="lead">You start with twelve fighters, and the six clan masters, Yoshiro and Enma are free to everyone. More join as the story opens, or bring your own ninja. Each fighter below has two jutsu and a dragon; their element is their dragon's. Portraits, styles and jutsu are on the <a href="../fighters/index.html">fighters page</a>.</p>
  <div class="grid" id="fighter-list"></div>
+ <div id="arc-fighters" hidden></div>
 </div></section>
 </main>
 <footer id="foot"></footer>
 <script src="site.js"></script>
+<script src="arcs.js"></script>
 <script>
 {
 const { put, esc, cards } = W;
 put('mode-list', cards([
-  ['1 v 1', 'You against one fighter, round after round. Best of 1, 3 or 5.'],
-  ['2 v 2', 'You and a partner against two. A round ends when one side is all down.'],
+  ['1 v 1', 'You against one fighter. Empty both of their health bars to win.'],
+  ['2 v 2', 'You and a partner against two. A round ends when one side is all down, and the match when that side has no bars left.'],
   ['King of the Hill', 'Five fighters, two in the ring at a time. The winner stays with a quarter of their health back; the loser goes to the back of the line.'],
   ['League', 'Four fighters, everyone fights everyone once, 3 points a win.'],
-  ['Free for All', 'Six fighters, everyone for themselves. Back in 3 s after a KO; first to 5, 10 or 15 KOs wins.'],
-  ['Arcade', 'Climb the tower: one fighter after another, best of three, harder each stage, a clan master at the top. Lose once and it’s over. Easy to Master.'],
-  ['Survival', 'Endless 1 v 1: one round per fighter, your health carried over. How far can you go?'],
+  ['Free for All', 'Six fighters, everyone for themselves. Lose a health bar and you’re down till the round is over; lose both and you’re out. Last one left wins.'],
+  ['Arcade', 'Climb the tower: one fighter after another, two health bars each, harder each stage, a clan master at the top. Lose once and it’s over. Easy to Master.'],
+  ['Survival', 'Endless 1 v 1: one fighter after another, and a win gives back only a little health. How far can you go?'],
   ['Survival 2 v 2', 'Survival with a partner (a friend or the AI) against two at a time.'],
   ['Training', 'A partner who never goes down: health comes back, chakra and smoke steps stay full. Includes a seven-lesson PvP tutorial.'],
 ]));
 put('fight-list', [
-  ['Smoke step', 'Your escape: vanish out of a beating in a puff of smoke. You have five, and they come back on a cooldown. Stepping out of a combo also heals some of what it took.'],
-  ['Chakra and jutsu', 'Stand still and hold <kbd>Z</kbd> or <kbd>LT</kbd> to charge chakra. Every fighter has two jutsu, and a dragon that only opens up once you’re below half health. Nobody starts a round with a jutsu ready.'],
+  ['Smoke step', 'Your escape: vanish out of a beating in a puff of smoke. You have three, and they come back on a cooldown; spend the last one and you wait for all three. Stepping out of a combo also heals some of what it took.'],
+  ['Chakra and jutsu', 'Stand still and hold <kbd>Z</kbd> or <kbd>LT</kbd> to charge chakra. Every fighter has two jutsu, and a dragon that only opens up on your last health bar. Nobody starts a round with a jutsu ready.'],
   ['Smoke Duel', 'Catch a foe in the air and it becomes a duel of reflexes: wait for the punch or kick cue to close, and press it the instant it says NOW. Too early and you’re out of that round.'],
   ['Ninja Rush', 'Win a clash and you get a burst of punches and kicks on your foe.'],
   ['Combos and executions', 'Taking a hit breaks your combo string. Executions never kill; they take 20% of max health.'],
-  ['Rounds', 'No round clock: a round ends on a KO. Buffs, debuffs and chakra are cleared every round.'],
+  ['Rounds', 'Each health bar is a round. Empty one and the round ends: the loser gets up on their next bar, and whoever is still standing keeps the health they have left. Buffs, debuffs and chakra are cleared every round.'],
 ].map(([t, p]) => `<div class="card s"><h4>${esc(t)}</h4><p>${p}</p></div>`).join(''));
 put('arena-list', cards([
   ['Harbor Quay', 'A flat quay by the water. Run on walls and water.'],
@@ -159,8 +162,14 @@ put('arena-list', cards([
 ]));
 const EL = { fire: ['Fire', '#d6452f'], water: ['Water', '#1aa6b7'], thunder: ['Lightning', '#8a5cd6'], wind: ['Wind', '#2f9e78'] };
 const F = [["Kagari", "篝", "fire"], ["Enji", "炎", "fire"], ["Mizuha", "水", "water"], ["Shizuku", "雫", "water"], ["Namiji", "波", "water"], ["Ganryu", "岩", "water"], ["Raiku", "雷", "thunder"], ["Inazu", "稲", "thunder"], ["Fuuka", "風", "wind"], ["Kazane", "颯", "wind"], ["Arashi", "嵐", "wind"], ["Tsumugi", "紡", "fire"], ["Yoshiro", "吉", "water"], ["Enma", "閻", "fire"], ["Ember Master", "炭", "fire"], ["River Master", "翠", "water"], ["Hammer Master", "雷", "thunder"], ["Sky Master", "羽", "wind"], ["Night Master", "盗", "wind"], ["Cloth Master", "白", "water"]];
-put('fighter-list', F.map(([n, k, e]) => `<div class="card s" style="--c:${EL[e][1]};padding:14px"><span class="k" style="font-size:34px" aria-hidden="true">${k}</span><h4>${esc(n)}</h4><span class="tag">${EL[e][0]} dragon</span></div>`).join('') +
+const card = ([n, k, e, boss]) => `<div class="card s" style="--c:${EL[e][1]};padding:14px"><span class="k" style="font-size:34px" aria-hidden="true">${k}</span><h4>${esc(n)}</h4><span class="tag">${EL[e][0]} dragon</span>${boss ? '<span class="tag">Arc boss</span>' : ''}</div>`;
+put('fighter-list', F.map(card).join('') +
   '<div class="card s"><h4>Your ninja</h4><p>Bring your own ninja, in your own look, with the jutsu you’ve slotted.</p></div>');
+if (window.ARCS) {
+  document.getElementById('arc-fighters').hidden = false;
+  put('arc-fighters', '<h3>Story arc fighters</h3><p class="lead">Beat them in their arc to add them to your roster. The arcs begin with quests from chapter 4 on.</p>'
+    + window.ARCS.fighters.map((a) => `<h4 style="margin:26px 0 12px;font-size:19px">${esc(a.arc)} <span class="muted">· chapter ${a.chapter}</span></h4><div class="grid">${a.list.map(card).join('')}</div>`).join(''));
+}
 }
 </script>
 </body>

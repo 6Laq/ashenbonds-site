@@ -3,7 +3,7 @@ Ashen Bonds | Developer credit: narcomon
 Development screenshots
 
 castle-town.jpg (1920 × 1080) — A shinobi approaches the lantern-lit houses on a raid.
-mission-board.jpg (2559 × 1436) — The mission board shows the Kurogane Castle Town briefing.
+mission-board.jpg (2560 × 1440) — The mission board opens on a painted map of the country.
 frozen-lake.jpg (2560 × 1440) — A fighter channels jutsu on the ice at Frozen Lake.
 hideout.jpg (2559 × 1439) — A flowering tree overlooks the paths through the hideout.
 technique-tree.jpg (2528 × 1422) — The technique tree shows the skills a ninja can learn.
