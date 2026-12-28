@@ -117,7 +117,7 @@ a.card:hover { border-color: var(--gold); color: var(--ink) }
 .world-page .lead, .fighters-page .lead { max-width: 100ch }
 .country { display: grid; grid-template-columns: minmax(0, 1fr) 23rem; gap: 1.2rem; align-items: start; margin-top: 1.4rem }
 .cm-frame, .cm-panel { border: 1px solid var(--edge); background: var(--panel); padding: 6px }
-.cm-view { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #274650; outline: 1px solid var(--edge); user-select: none; -webkit-user-select: none; isolation: isolate; scroll-margin-top: .5rem }
+.cm-view { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #274650; outline: 1px solid var(--edge); user-select: none; -webkit-user-select: none; isolation: isolate; scroll-margin-top: .5rem; container-type: inline-size }
 .cm-land, .cm-near, .cm-pins { position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 16 / 9; transform-origin: 0 0 }
 .cm-near, .cm-pins { visibility: hidden }
 .cm-near.on, .cm-pins.on { visibility: visible }
@@ -341,6 +341,9 @@ html:has(.has-drawer) { scroll-padding-bottom: 10rem }
   .d-table thead .paper { height: 8.4rem } .d-table thead img { height: 7.6rem } .d-table thead b { font-size: .92rem }
   .has-drawer { padding-bottom: 10rem }
 }
-@media (min-width: 641px) and (max-width: 1000px) { .cm-plate b { font-size: .95rem } .cm-pin b { font-size: .85rem } .cm-pin svg { width: 32px; height: 38px } .cm-pin { translate: -50% -34px } }
-@media (max-width: 400px) { .clans img { width: 4.6rem } }
+/* the provinces' names shrink with the map, or they lie over each other on a small one */
+@media (min-width: 641px) { .cm-pins .cm-plate { padding: clamp(.25rem, .72cqw, .45rem) clamp(.4rem, 1.5cqw, .95rem) } .cm-plate b { font-size: clamp(.72rem, 1.9cqw, 1.12rem) } .cm-plate small { font-size: clamp(.72rem, 1.5cqw, .85rem) }
+  .cm-pin b { padding: clamp(.2rem, .55cqw, .35rem) clamp(.35rem, 1.1cqw, .7rem); font-size: clamp(.74rem, 1.8cqw, .98rem) } }
+@media (min-width: 641px) and (max-width: 1000px) { .cm-pin svg { width: 32px; height: 38px } .cm-pin { translate: -50% -34px } }
+@media (max-width: 400px) { .clans img { width: 4.6rem } .cm-pins .cm-plate { padding: .2rem .3rem } .cm-plate b { font-size: .66rem } .cm-plate small { font-size: .68rem } .cm-pin b { padding: .1rem .3rem; font-size: .7rem; line-height: 1.05 } }
 @media (prefers-reduced-motion: reduce) { .country .cl { animation: none } .cm-pin svg, .cm-lines path { transition: none } }
