@@ -1,6 +1,6 @@
 Ashen Bonds
 
-Developer — narcomon
+Developer — RetrobornDev
 Status — In development
 Platform — Web browser (HTML5)
 Price — Free to play on itch.io, with optional support
