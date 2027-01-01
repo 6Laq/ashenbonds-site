@@ -50,36 +50,36 @@ const { put, esc } = W;
 const A = { U: '↑', D: '↓', L: '←', R: '→' };
 const S = (s) => s.split('').map((c) => A[c]).join(' ');
 const clans = [
-  { n: 'Sumibana', k: '炭', c: '#d6452f', el: 'Fire · embers', trait: ['Banked Coals', 'Your burns last half again as long.'], buff: ['Kindled Blade', 'Your weapon sets those it hits alight, for 10 s.'],
+  { id: 'sumibana', n: 'InferKnos', k: '炭', c: '#d6452f', el: 'Fire · embers', trait: ['Banked Coals', 'Your burns last half again as long.'], buff: ['Kindled Blade', 'Your weapon sets those it hits alight, for 10 s.'],
     pass: [['Ash Lungs', 'Take 30% less from fire and smoke.'], ['Flare Up', 'Kills on burning enemies give chakra back.']],
     j: [['Ember Bloom', 'RRLD', 'Embers ring you; a second later each bursts into flame.'], ['Ash Veil', 'RRLU', 'A cloud of ash that blinds those in it; burning spreads between them.'], ['Kiln Heart', 'RRLL', 'Elder: for 8 s every blow erupts in flame, then a ring of fire bursts round you.']] },
-  { n: 'Kawasemi', k: '翠', c: '#1aa6b7', el: 'Water · the kingfisher', trait: ['Riverborn', 'Faster on water, and chakra comes back while you are on it.'], buff: ['Tide Skin', 'Each hit you take heals you a little, for 12 s.'],
+  { id: 'kawasemi', n: 'Neptunians', k: '翠', c: '#1aa6b7', el: 'Water · the kingfisher', trait: ['Riverborn', 'Faster on water, and chakra comes back while you are on it.'], buff: ['Tide Skin', 'Each hit you take heals you a little, for 12 s.'],
     pass: [['Kingfisher Eye', 'Bigger critical hits striking from the air.'], ['Calm Current', 'Healing items heal more.']],
     j: [['Kingfisher Dive', 'LLRU', 'Leap high and plunge onto your target in a splash that throws everyone back.'], ['Still Pond', 'LLRD', 'A pond round you: enemies in it slow down, and you heal while you stay.'], ['Riverbed Rising', 'LLRL', 'Elder: ride a wave straight ahead, sweeping everyone in its path along.']] },
-  { n: 'Inazuchi', k: '雷', c: '#8a5cd6', el: 'Lightning · the thunder hammer', trait: ['Static Step', 'Your dash leaves a spark that zaps.'], buff: ['Thunder Drum', 'Attack 20% faster, for 10 s.'],
+  { id: 'inazuchi', n: 'Volters', k: '雷', c: '#8a5cd6', el: 'Lightning · the thunder hammer', trait: ['Static Step', 'Your dash leaves a spark that zaps.'], buff: ['Thunder Drum', 'Bare hands and any weapon but a bow hit 20% harder for 10 s.'],
     pass: [['Charged Heart', 'Every fourth hit stuns for a moment.'], ['Grounded', 'Shorter stagger when you are hit.']],
     j: [['Thunder Mallet', 'UULR', 'Keep holding to charge, then slam: a ring of lightning stuns all round you.'], ['Storm Nail', 'UULD', 'A lightning stake that zaps those near it. Cast again to blink to it.'], ["Heaven's Anvil", 'UULU', 'Elder: mark up to five enemies; a hammer of lightning falls on each in turn.']] },
-  { n: 'Sorahane', k: '羽', c: '#2f9e78', el: 'Wind · the sky feather', trait: ['Light Bones', 'No fall damage, and one more dash in the air.'], buff: ['Feather Guard', 'The next hit within 8 s misses you.'],
+  { id: 'sorahane', n: 'High Guards', k: '羽', c: '#2f9e78', el: 'Wind · the sky feather', trait: ['Light Bones', 'No fall damage, and one more dash in the air.'], buff: ['Feather Guard', 'The next hit within 8 s misses you.'],
     pass: [['Tailwind', 'Move 8% faster.'], ['Updraft', 'Your dash comes back 20% sooner.']],
     j: [['Feather Step', 'DDUL', 'One more jump, even in the air, then a glide.'], ['Gale Pin', 'DDUR', 'A bolt of wind: pins your target to a wall, or blasts it back.'], ['Thousand Feathers', 'DDUU', 'Elder: leap skyward and rain feathers of wind on everything below.']] },
-  { n: 'Roburesu', k: '盗', c: '#7d5ad1', el: 'Ink and smoke · thieves of the night', trait: ['Light Fingers', 'More loot from crates and bodies.'], buff: ['Shadow Veil', 'Unseen for 6 s; your first strike is a critical hit.'],
+  { id: 'roburesu', n: 'Shaderz', k: '盗', c: '#7d5ad1', el: 'Ink and smoke · night infiltrators', trait: ['Light Fingers', 'More loot from crates and bodies.'], buff: ['Shadow Veil', 'Unseen for 6 s; your first strike is a critical hit.'],
     pass: [['Night Step', 'Quieter, and slower to be spotted.'], ['Cutpurse', 'Stealth takedowns drop ryo.']],
     j: [['Smoke Double', 'LDRU', 'Copies of you step out of the smoke and fight beside you (more and for longer as your rank grows).'], ['Ink Step', 'LDRD', 'Vanish in ink and appear behind your target; those near lose track of you.'], ['Night Market', 'LDRL', 'Elder: flicker between up to four enemies, cutting each and lifting its purse.']] },
-  { n: 'Shirotae', k: '白', c: '#b8962e', el: 'Cloth seals · support', trait: ['Tight Wraps', 'Healing items heal 30% more.'], buff: ['Silk Ward', 'A shield that soaks up damage, for 10 s.'],
+  { id: 'shirotae', n: 'Threadheads', k: '白', c: '#b8962e', el: 'Cloth seals · support', trait: ['Tight Wraps', 'Healing items heal 30% more.'], buff: ['Silk Ward', 'A shield that soaks up damage, for 10 s.'],
     pass: [['Ward Thread', 'Take less damage under 30% health.'], ['Mender', 'Mending Seal gives chakra back too.']],
     j: [['Binding Cloth', 'RDLU', 'Cloth binds one enemy where it stands (a boss, not for long).'], ['Mending Seal', 'RDLD', 'A seal on the ground that heals whoever stands on it.'], ['White Shroud', 'RDLL', 'Elder: cloth floods the ground, binding enemies and shielding you.']] },
 ];
-put('clan-list', clans.map((c) => `<div class="card s" id="${c.n.toLowerCase()}" style="--c:${c.c}"><span class="k" aria-hidden="true">${c.k}</span><h4>${esc(c.n)}</h4><div class="muted">${esc(c.el)}</div>
+put('clan-list', clans.map((c) => `<div class="card s" id="${c.id}" style="--c:${c.c}"><span class="k" aria-hidden="true">${c.k}</span><h4>${esc(c.n)}</h4><div class="muted">${esc(c.el)}</div>
 <p><b>Trait · ${esc(c.trait[0])}:</b> ${esc(c.trait[1])}</p><p><b>Buff · ${esc(c.buff[0])}:</b> ${esc(c.buff[1])}</p>
 ${c.pass.map((p) => `<p><b>Passive · ${esc(p[0])}:</b> ${esc(p[1])}</p>`).join('')}
-<table style="margin-top:12px"><tbody>${c.j.map((j) => `<tr><td><b>${esc(j[0])}</b><br><span class="muted">${esc(j[2])}</span></td><td class="seal" aria-label="Seals ${esc(j[1])}">${S(j[1])}</td></tr>`).join('')}</tbody></table></div>`).join(''));
+${c.j.map((j) => `<div class="jutsu"><div><b>${esc(j[0])}</b><span class="seal" aria-label="Seals ${esc(j[1])}">${S(j[1])}</span></div><p>${esc(j[2])}</p></div>`).join('')}</div>`).join(''));
 const trials = [
-  ['Sumibana', 'Kindling: defeat 10 enemies', 'The Mountain of Fire: 12 kills and extract on Hinoyama', 'Ember Heart: the Ember Oni', 'The Kiln: 6 oni, then the Drum Oni'],
-  ['Kawasemi', 'Bright Eyes: search 8 crates', 'Salt Water: 6 crates and extract at the harbor', 'The Sea Captain: the Wakō Captain', 'Low Over the Water: 6 Onmoraki and 6 rescues'],
-  ['Inazuchi', 'First Thunder: 15 kills', 'The Long Storm: 20 kills and 2 extractions', 'Break the Iron: the Kurogane Warlord', 'The Thunder Beast: 2 Thunder Nue and the Labyrinth Warden'],
-  ['Sorahane', 'Unseen Wings: 5 executions', 'Cold Air: 10 kills and extract on the pass', 'The Frost Above: the Frost Oni', 'Crows on the Roofs: 2 Tengu Elders and 10 executions'],
-  ['Roburesu', 'Empty Pockets: search 6 bodies', 'Quiet Hands: 8 executions and 10 crates', 'Steal the Show: the Kabuki Master', 'The Biggest Purse: 20 crates and the Nine-Tailed Fox'],
-  ['Shirotae', 'Bandages: extract twice', 'Behind Bars: 8 crates and extract from the prison', 'The Jailer: the Gokumon Warden', 'White Cloth: 10 rescues and 3 extractions'],
+  ['InferKnos', 'Kindling: defeat 10 enemies', 'The Mountain of Fire: 12 kills and extract on Thermal Ward', 'Ember Heart: Cinderan', 'The Kiln: 6 oni, then Drazan'],
+  ['Neptunians', 'Bright Eyes: search 8 crates', 'Salt Water: 6 crates and extract on Deadend Pier', 'The Sea Captain: the Wakō Captain', 'Low Over the Water: 6 Onmoraki and 6 rescues'],
+  ['Volters', 'First Thunder: 15 kills', 'The Long Storm: 20 kills and 2 extractions', 'Break the Iron: the Kurogane Warlord', 'The Thunder Beast: 2 Thunder Nue and the Labyrinth Warden'],
+  ['High Guards', 'Unseen Wings: 5 executions', 'Cold Air: 10 kills and extract on Whiteout Checkpoint', 'The Frost Above: Moros', 'Crows on the Roofs: 2 Tengu Elders and 10 executions'],
+  ['Shaderz', 'Empty Pockets: search 6 bodies', 'Quiet Hands: 8 executions and 10 crates', 'Steal the Show: the Kabuki Master', 'The Biggest Purse: 20 crates and the Nine-Tailed Fox'],
+  ['Threadheads', 'Bandages: extract twice', 'Behind Bars: 8 crates and extract from Black Rock Prison', 'The Jailer: the Gokumon Warden', 'White Cloth: 10 rescues and 3 extractions'],
 ];
 put('trial-list', trials.map((r) => `<tr>${r.map((t, i) => (i ? `<td>${esc(t)}</td>` : `<td><b>${esc(t)}</b></td>`)).join('')}</tr>`).join(''));
 }

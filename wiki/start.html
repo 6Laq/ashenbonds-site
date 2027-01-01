@@ -17,7 +17,7 @@
 <section id="basics"><div class="wrap">
  <h2>Basics</h2>
  <p class="lead">Your ninja lives at the hideout between raids: that's where you keep your stash, shop, train and visit your clan master.</p>
- <div class="grid" id="basics-list"></div>
+ <div class="flow" id="basics-list"></div>
 </div></section>
 
 <section id="first-raid"><div class="wrap split">
@@ -26,8 +26,8 @@
   <ol class="steps s" style="margin-top:18px">
    <li>Make your ninja and choose a clan. Not sure? Any is fine: you can change later (it costs a lot).</li>
    <li>Practice moving and signing a jutsu in the training yard. Open Settings → Control guide to find the buttons for your setup.</li>
-   <li>At the hideout, open the mission board and start with Kurogane castle town.</li>
-   <li>Move quietly: tall grass and crouching on branches keep you hidden. Take guards from behind.</li>
+   <li>At the hideout, open the mission board and start with Castle District.</li>
+   <li>Move quietly: tall grass and crouching on branches keep you hidden, and guards see you from less far in the shade. Take guards from behind.</li>
    <li>Search crates and bodies, then head for an extraction point and get home with your loot.</li>
   </ol>
  </div>
@@ -38,19 +38,22 @@
  <h2>Controls</h2>
  <p class="lead">These are the default bindings. Open <b>Settings → Control guide</b> in the game to see your own keyboard and controller bindings. The tool entries use hold-and-release aiming. See <a href="pvp.html#controls">arena controls</a> for PvP.</p>
  <h3>Moving</h3>
- <p class="s">The camera stays behind you. Standing, you look only as far as your head turns. On the move, it holds still as you weave or sidestep, and comes round behind you once you turn and keep going that way. Look up and it moves in close. While you aim, lock on or run on a wall, it can turn all the way round.</p>
+ <p class="s">The camera stays behind you. On the move, turning the view turns you with it. Standing still, it turns your head first; keep turning past your shoulder and your body turns on the spot, all the way round if you like. The camera holds still as you weave or sidestep, and comes round behind you once you turn and keep going that way. Look up and it moves in close.</p>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
-  <tr class="s"><td>Move</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td><kbd>Left stick</kbd></td></tr>
+  <tr class="s"><td>Walk</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td><kbd>Left stick</kbd></td></tr>
   <tr class="s"><td>Look left, right, up and down</td><td><kbd>Mouse</kbd>, or <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td><kbd>Right stick</kbd></td></tr>
+  <tr class="s"><td>Swap shoulder: the camera on your other side, until you swap back</td><td><kbd>Y</kbd></td><td><kbd>D-pad ←</kbd> when not locked on</td></tr>
   <tr class="s"><td>Capture the mouse</td><td><kbd>Click</kbd> the game, or press any key in play</td><td>Not needed</td></tr>
-  <tr class="s"><td>Walk or jog</td><td><kbd>Caps</kbd> switches</td><td>Push <kbd>Left stick</kbd> a little to walk, further to jog</td></tr>
-  <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift / R-Shift</kbd></td><td>Hold <kbd>B</kbd></td></tr>
+  <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift / R-Shift</kbd></td><td>Hold <kbd>RT</kbd> on the move. Not while crouched, in cover or aiming</td></tr>
   <tr class="s"><td>Sprint without holding</td><td>Controller only</td><td><kbd>Not bound</kbd> switches it on, until you stop</td></tr>
-  <tr class="s"><td>Dodge roll</td><td>Tap <kbd>Shift / R-Shift</kbd></td><td>Tap <kbd>B</kbd></td></tr>
+  <tr class="s"><td>Dodge</td><td><kbd>R</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>Keep dodging, one after another</td><td>Hold <kbd>R</kbd> and push <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td>Hold <kbd>B</kbd> and push <kbd>Left stick</kbd></td></tr>
   <tr class="s"><td>Jump (again in the air: double jump)</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Long jump, and more of them for as long as you hold it (uses a lot of stamina)</td><td><kbd>Space</kbd> while sprinting</td><td><kbd>A</kbd> while sprinting</td></tr>
+  <tr class="s"><td>Roll out of a hard landing</td><td><kbd>R</kbd> or <kbd>C</kbd> as you land</td><td><kbd>B</kbd> or <kbd>L3</kbd> as you land</td></tr>
   <tr class="s"><td>Crouch, and stand up again</td><td><kbd>C</kbd></td><td><kbd>L3</kbd></td></tr>
   <tr class="s"><td>Slide</td><td><kbd>C</kbd> while sprinting</td><td><kbd>L3</kbd> while sprinting</td></tr>
-  <tr class="s"><td>Run up walls, trees and towers</td><td>Run or jump at one, steer with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. <kbd>Space</kbd> leaps off, <kbd>C</kbd> lets go</td><td>Run or jump at one, steer with <kbd>Left stick</kbd>. <kbd>A</kbd> leaps off, <kbd>L3</kbd> lets go</td></tr>
+  <tr class="s"><td>Run up walls, trees and towers</td><td>Jump at one, steer with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. <kbd>Space</kbd> leaps off, <kbd>C</kbd> lets go</td><td>Jump at one, steer with <kbd>Left stick</kbd>. <kbd>A</kbd> leaps off, <kbd>L3</kbd> lets go</td></tr>
   <tr class="s"><td>Hang from a ledge</td><td>Hold <kbd>Q / L</kbd> in the air by one; let go to drop</td><td>Hold <kbd>LB</kbd> in the air by one; let go to drop</td></tr>
   <tr class="s"><td>From a ledge</td><td><kbd>Space</kbd> leaps off; toward the wall + <kbd>Space</kbd> climbs up; away + <kbd>Space</kbd> drops to the ledge below</td><td><kbd>A</kbd> leaps off; toward the wall + <kbd>A</kbd> climbs up; away + <kbd>A</kbd> drops to the ledge below</td></tr>
   <tr class="s"><td>On water (uses chakra)</td><td>Walk out onto it. <kbd>C</kbd> drops in, <kbd>Space</kbd> leaps back up</td><td>Walk out onto it. <kbd>L3</kbd> drops in, <kbd>A</kbd> leaps back up</td></tr>
@@ -64,36 +67,86 @@
   <tr class="s"><td>Look round its edge, or over a low one</td><td>At the edge, keep pushing <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> past it; at a low wall, let go, then push toward it</td><td>At the edge, keep pushing <kbd>Left stick</kbd> past it; at a low wall, let go, then push toward it</td></tr>
   <tr class="s"><td>Knock on it: a guard who hears comes to look</td><td><kbd>E</kbd></td><td><kbd>D-pad ↑</kbd></td></tr>
   <tr class="s"><td>Take a guard who has not noticed you (on your own, not in co-op): pull him in behind the wall and finish him quietly. You stay in cover</td><td><kbd>Left click / J</kbd> when he is close to the end of the wall you are at, or right across a low wall</td><td><kbd>X</kbd> when he is close to the end of the wall you are at, or right across a low wall</td></tr>
-  <tr class="s"><td>Roll to the next wall or crate, up to 6 m away (uses the stamina of a dodge)</td><td>At the edge, keep pushing <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> past it + tap <kbd>Shift / R-Shift</kbd></td><td>At the edge, keep pushing <kbd>Left stick</kbd> past it + tap <kbd>B</kbd></td></tr>
-  <tr class="s"><td>Leave it (dodge and light attack do the two moves above instead, when they can)</td><td>Pull away with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, or sprint off (hold <kbd>Shift / R-Shift</kbd> and push any way), or tap <kbd>Shift / R-Shift</kbd>, <kbd>Space</kbd>, <kbd>Left click / J</kbd>, <kbd>Right click / K</kbd>, <kbd>Q / L</kbd> or <kbd>C</kbd> (stands you up)</td><td>Pull away with <kbd>Left stick</kbd>, or sprint off (hold <kbd>B</kbd> and push any way), or tap <kbd>B</kbd>, <kbd>A</kbd>, <kbd>X</kbd>, <kbd>Y</kbd>, <kbd>LB</kbd> or <kbd>L3</kbd> (stands you up)</td></tr>
-  <tr class="s"><td>Aiming or signing seals leaves it too</td><td><kbd>G</kbd>, or hold <kbd>B</kbd> with a bow, or hold <kbd>Z</kbd></td><td>Hold <kbd>RT</kbd> + <kbd>D-pad ↑</kbd> <kbd>D-pad ←</kbd> <kbd>D-pad →</kbd>, or hold <kbd>RB</kbd> with a bow, or hold <kbd>LT</kbd></td></tr>
-  <tr class="s"><td>Leave it with a dodge roll</td><td>Tap <kbd>Shift / R-Shift</kbd>: you go the way you push <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, or straight out from the wall with no push or a push into it</td><td>Tap <kbd>B</kbd>: you go the way you push <kbd>Left stick</kbd>, or straight out from the wall with no push or a push into it</td></tr>
+  <tr class="s"><td>Roll to the next wall or crate, up to 6 m away (uses the stamina of a dodge)</td><td>At the edge, keep pushing <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> past it + tap <kbd>R</kbd></td><td>At the edge, keep pushing <kbd>Left stick</kbd> past it + tap <kbd>B</kbd></td></tr>
+  <tr class="s"><td>Leave it (dodge and light attack do the two moves above instead, when they can)</td><td>Pull away with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, or sprint off (hold <kbd>Shift / R-Shift</kbd> and push any way), or tap <kbd>R</kbd>, <kbd>Space</kbd>, <kbd>Left click / J</kbd>, <kbd>Right click / K</kbd>, <kbd>Q / L</kbd> or <kbd>C</kbd> (stands you up)</td><td>Pull away with <kbd>Left stick</kbd>, or tap <kbd>B</kbd>, <kbd>A</kbd>, <kbd>X</kbd>, <kbd>Y</kbd>, <kbd>LB</kbd> or <kbd>L3</kbd> (stands you up)</td></tr>
+  <tr class="s"><td>Aiming or signing seals leaves it too</td><td><kbd>G</kbd>, or hold <kbd>B</kbd> with a bow or a tool in hand, or hold <kbd>Z</kbd></td><td>Hold <kbd>RB</kbd> with a bow or a tool in hand, or hold <kbd>LT</kbd></td></tr>
+  <tr class="s"><td>Leave it with a dodge roll</td><td>Tap <kbd>R</kbd>: you go the way you push <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, or straight out from the wall with no push or a push into it</td><td>Tap <kbd>B</kbd>: you go the way you push <kbd>Left stick</kbd>, or straight out from the wall with no push or a push into it</td></tr>
+ </tbody></table>
+ <h3>Hiding in the shade</h3>
+ <p class="s">On any raid, alone or in a squad, above ground: not at the hideout or in PvP. (The mine under Castle District, the catacombs under Signal Grove, Whiteout Checkpoint and Thermal Ward and the sea caves under Deadend Pier have rules of their own: see the next part.) Buildings, trees, cliffs and walls keep the sun’s or the moon’s light off you. Their shade stays put all day or all night and moves at dusk and dawn, when there is none for a few seconds. A lantern, fire or lava within 5 m undoes it, and so does being on fire. Knock down the tree or house and its shade goes too. In the Lantern Quarter and at the Yokai Festival there is shade only up on the roofs. A teammate standing in the light is still seen. The edges of the screen dim while it hides you.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Be harder to see: guards spot you from about 60% as far as in the light, and from less far still when you crouch</td><td>Stand in the shade, or <kbd>C</kbd> there</td><td>Stand in the shade, or <kbd>L3</kbd> there</td></tr>
+  <tr class="s"><td>On a solo raid, shake off a guard who is after you (not a boss), once he is more than 8 m away. In a squad this works only on night patrols</td><td><kbd>C</kbd> in the shade, and stay down</td><td><kbd>L3</kbd> in the shade, and stay down</td></tr>
+  <tr class="s"><td>Get chakra back slowly, up to 50% of the bar. It starts after 1.5 seconds, with no enemy after you within 40 m</td><td>Stand still in the shade, or <kbd>C</kbd> and sneak</td><td>Stand still in the shade, or <kbd>L3</kbd> and sneak</td></tr>
+ </tbody></table>
+ <h3>Castle District, Signal Grove, Deadend Pier, Whiteout Checkpoint and Thermal Ward: rings, whistle and the dark below</h3>
+ <p class="s">On Castle District, Signal Grove, Deadend Pier, Whiteout Checkpoint and Thermal Ward only, alone or in a squad. Under Castle District is a black iron mine, under Signal Grove are flooded catacombs, under Deadend Pier are smugglers’ sea caves, under Whiteout Checkpoint are ice caves, crypts and hot springs, and under Thermal Ward are lava tubes and a crypt. It is dark down there: the dead see you from less far, but torchlight or lava within 5 m gives you away. In a squad, levers and gates move for everyone.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Throw a line to an iron ring with a red cloth, up to 22 m away: it pulls you up onto the spot above. It works in the air too (uses 20 stamina)</td><td>Look at the ring, then <kbd>E</kbd> when “Throw a line” shows</td><td>Look at the ring, then <kbd>D-pad ↑</kbd> when “Throw a line” shows</td></tr>
+  <tr class="s"><td>Let go of the line on the way up</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Whistle: the nearest calm guard within 16 m, and only he, comes to look. The dead and beasts do not</td><td><kbd>C</kbd>, then <kbd>E</kbd> with nothing to use nearby. Not in cover: there it knocks</td><td><kbd>L3</kbd>, then <kbd>D-pad ↑</kbd> with nothing to use nearby. Not in cover: there it knocks</td></tr>
+  <tr class="s"><td>Crawl through a low opening in the mine, the catacombs or the sea caves. Enemies do not fit, but those who lose you there may wait by its ends for about 10 seconds</td><td><kbd>C</kbd>, then push into it with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Push back the other way to turn round</td><td><kbd>L3</kbd>, then push into it with <kbd>Left stick</kbd>. Push back the other way to turn round</td></tr>
+  <tr class="s"><td>On Whiteout Checkpoint only: slide down the ice chute, from the shrine’s terrace into the catacombs. It goes down only, and you cannot stop, jump or fight on the way</td><td>Step onto the ice at its top. <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> leans you left or right</td><td>Step onto the ice at its top. <kbd>Left stick</kbd> leans you left or right</td></tr>
+  <tr class="s"><td>Hide in steam or sulphur smoke: in Thermal Ward, above and below, and over the hot springs under Whiteout Checkpoint. It comes and goes. While it is up nobody sees you in it unless he is right beside you, even by lava or a torch, but guards still hear you. The steam grates in the Lantern Quarter and at the Yokai Festival do the same</td><td>Stand in it, or <kbd>C</kbd> there</td><td>Stand in it, or <kbd>L3</kbd> there</td></tr>
+  <tr class="s"><td>On a solo raid, shake off a guard who is after you (not a boss). In a squad this works only on night patrols</td><td>Stand in the steam, more than 3 m from him</td><td>Stand in the steam, more than 3 m from him</td></tr>
+  <tr class="s"><td>On Castle District, Deadend Pier and Thermal Ward only: pull a lever in the mine, the sea caves or the catacombs. Under Castle District and Deadend Pier one drains the water channel and one raises the stone gate (under Deadend Pier there is one on each side of it). Under Thermal Ward one raises the portcullis of the Labyrinth Warden’s keep. Pull it again to put it back. It is loud</td><td><kbd>E</kbd> at the lever</td><td><kbd>D-pad ↑</kbd> at the lever</td></tr>
+  <tr class="s"><td>Open a sealed way for good: the chainlock gate in the mine, the floodgate under Signal Grove, the two sealed doors under Deadend Pier, the magistrate’s side door in the harbor above, a sealed gate under Whiteout Checkpoint (there are four), the one under Thermal Ward, or the magazine yard’s door on Thermal Ward above. You need one shrine seal and you keep it. In a squad, a seal any of you took counts. It is loud</td><td><kbd>E</kbd> at the gate</td><td><kbd>D-pad ↑</kbd> at the gate</td></tr>
+  <tr class="s"><td>Get chakra back slowly in a quiet alcove, up to the whole bar. There are three in the mine, three under Signal Grove, three under Deadend Pier, five under Whiteout Checkpoint and five under Thermal Ward. No other place down there gives any back</td><td>Stand still there, or <kbd>C</kbd></td><td>Stand still there, or <kbd>L3</kbd></td></tr>
  </tbody></table>
  <h3>Fighting</h3>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Light attack</td><td><kbd>Left click / J</kbd></td><td><kbd>X</kbd></td></tr>
   <tr class="s"><td>Heavy attack</td><td><kbd>Right click / K</kbd></td><td><kbd>Y</kbd></td></tr>
-  <tr class="s"><td>Launcher, then the air finisher</td><td><kbd>Left click / J</kbd> then <kbd>Right click / K</kbd>; <kbd>Space</kbd>, then <kbd>Right click / K</kbd> in the air</td><td><kbd>X</kbd> then <kbd>Y</kbd>; <kbd>A</kbd>, then <kbd>Y</kbd> in the air</td></tr>
-  <tr class="s"><td>Block; parry just as a blow lands</td><td>Hold <kbd>Q / L</kbd>; press it late to parry</td><td>Hold <kbd>LB</kbd>; press it late to parry</td></tr>
-  <tr class="s"><td>Break away while being hit</td><td><kbd>Shift / R-Shift</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>Block; parry just as a blow lands (a red flash means it cannot be blocked)</td><td>Hold <kbd>Q / L</kbd>; press it late to parry</td><td>Hold <kbd>LB</kbd>; press it late to parry</td></tr>
+  <tr class="s"><td>Perfect dodge: out of smoke behind whoever struck at you</td><td><kbd>R</kbd> just before the blow lands</td><td><kbd>B</kbd> just before the blow lands</td></tr>
+  <tr class="s"><td>Duck a high blow: a gold flare over their head shows it coming, and it goes over you. Middle, low and air blows still hit, and giants and beasts cannot be ducked</td><td><kbd>C</kbd> as the flare shows, and stay down</td><td><kbd>L3</kbd> as the flare shows, and stay down</td></tr>
+  <tr class="s"><td>Smoke step, while you are being hit: out behind them (uses half your stamina)</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Break-fall: roll straight up when a blow throws you off your feet, instead of lying there a moment</td><td><kbd>Space</kbd> just as you land</td><td><kbd>A</kbd> just as you land</td></tr>
+  <tr class="s"><td>Ninja Clash, when your blow meets a rival ninja’s: most right presses wins</td><td>Press the one shown: <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></td><td>Press the one shown: <kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd>, or <kbd>D-pad ←</kbd> <kbd>D-pad ↑</kbd> <kbd>D-pad →</kbd> <kbd>D-pad ↓</kbd></td></tr>
+  <tr class="s"><td>Jutsu Clash, on a raid, alone or in a squad, when any attacking jutsu of yours meets the element shot of a boss or a Blood Moon oni: each right press pushes his back. Win with a level 2 jutsu and it hits 25% harder; with a level 3 one, 50%</td><td>Press the one shown: <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></td><td>Press the one shown: <kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd>, or <kbd>D-pad ←</kbd> <kbd>D-pad ↑</kbd> <kbd>D-pad →</kbd> <kbd>D-pad ↓</kbd></td></tr>
   <tr class="s"><td>Execute an unaware enemy</td><td><kbd>Left click / J</kbd> from behind</td><td><kbd>X</kbd> from behind</td></tr>
   <tr class="s"><td>Finish an enemy whose posture is broken (not a boss)</td><td><kbd>Left click / J</kbd> up close, from any side</td><td><kbd>X</kbd> up close, from any side</td></tr>
+  <tr class="s"><td>Go after someone you blew away: out of smoke behind them (uses chakra with bare hands or any weapon but a bow; with a bow, stamina)</td><td><kbd>Left click / J</kbd> while PURSUE shows</td><td><kbd>X</kbd> while PURSUE shows</td></tr>
   <tr class="s"><td>Guard at a window, from the ledge under it</td><td><kbd>Left click / J</kbd> pulls him out, <kbd>Right click / K</kbd> kills him there</td><td><kbd>X</kbd> pulls him out, <kbd>Y</kbd> kills him there</td></tr>
   <tr class="s"><td>Lock on, and let go</td><td><kbd>Middle click / F</kbd></td><td><kbd>R3</kbd></td></tr>
   <tr class="s"><td>Switch target (locked on)</td><td><kbd>Wheel ↑</kbd> <kbd>Wheel ↓</kbd></td><td><kbd>D-pad ←</kbd> <kbd>D-pad →</kbd></td></tr>
   <tr class="s"><td>Switch weapon</td><td><kbd>X</kbd></td><td><kbd>D-pad ↓</kbd></td></tr>
-  <tr class="s"><td>Put your weapon away, or draw it</td><td><kbd>X</kbd> round to bare hands</td><td><kbd>D-pad ↑</kbd> with nothing to use nearby</td></tr>
-  <tr class="s"><td>Bow: aim</td><td>Hold <kbd>B</kbd></td><td>Hold <kbd>RB</kbd></td></tr>
+  <tr class="s"><td>Put your weapon away, or draw it</td><td><kbd>X</kbd> round to bare hands</td><td><kbd>D-pad ↑</kbd> with nothing to use nearby. On Castle District, Signal Grove, Deadend Pier, Whiteout Checkpoint and Thermal Ward, stand up first: crouched, it whistles</td></tr>
+  <tr class="s"><td>Bow: aim (with no tool in hand)</td><td>Hold <kbd>B</kbd></td><td>Hold <kbd>RB</kbd></td></tr>
   <tr class="s"><td>Bow: quick shot</td><td><kbd>Left click / J</kbd></td><td><kbd>X</kbd></td></tr>
   <tr class="s"><td>Bow: full draw</td><td>Hold <kbd>Right click / K</kbd>, let go to loose</td><td>Hold <kbd>Y</kbd>, let go to loose</td></tr>
  </tbody></table>
+ <h3>Bare hands, katana, staff and dual blades</h3>
+ <p class="s">On raids, alone or in a squad, in the training yard and at home, your bare hands, katana, staff and dual blades fight this way. Bare hands use the fighting type you pick in the stash: Techniques, Bare Hands. It is the same one your own ninja has in PvP. Each weapon has its own strings, the same for every forged one and every boss weapon of its kind. All of them are listed on the Training screen. Blows cost no stamina; dodges do. After a launcher lands there is none for 6 seconds. A brute can be launched once his guard is broken; bosses and giants cannot. A rival ninja can duck your high blows.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Launcher, after a blow lands (10 chakra)</td><td><kbd>Left click / J</kbd> + <kbd>Right click / K</kbd> together</td><td><kbd>X</kbd> + <kbd>Y</kbd> together</td></tr>
+  <tr class="s"><td>Up launcher, to open a string or end one (10 chakra)</td><td><kbd>W</kbd> + <kbd>Right click / K</kbd>. Already moving in: let go of <kbd>W</kbd>, then push it again</td><td><kbd>Left stick ↑</kbd> + <kbd>Y</kbd>. Already moving in: let go of the stick, then push it again</td></tr>
+  <tr class="s"><td>High blow</td><td><kbd>W</kbd> + <kbd>Left click / J</kbd>, pushed afresh the same way</td><td><kbd>Left stick ↑</kbd> + <kbd>X</kbd>, pushed afresh the same way</td></tr>
+  <tr class="s"><td>Low blow; crouched, a low string</td><td><kbd>S</kbd> + <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd>; or <kbd>C</kbd>, then <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd></td><td><kbd>Left stick ↓</kbd> + <kbd>X</kbd> or <kbd>Y</kbd>; or <kbd>L3</kbd>, then <kbd>X</kbd> or <kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Toward and away blows, to open a string</td><td>Run in or back off, still pushing, + <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd></td><td>Run in or back off, still pushing <kbd>Left stick</kbd>, + <kbd>X</kbd> or <kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Charged blow: with a katana the Charged Draw, with a staff the Charged Thrust, with dual blades the Charged Rush (full: breaks a guard and launches)</td><td>Hold <kbd>Right click / K</kbd>, let go; <kbd>Q / L</kbd> calls it off</td><td>Hold <kbd>Y</kbd>, let go; <kbd>LB</kbd> calls it off</td></tr>
+  <tr class="s"><td>The techniques you placed in the stash</td><td><kbd>Right click / K</kbd> after 3 or more <kbd>Left click / J</kbd>, while sprinting, or out of a dodge; bare hands only: the first <kbd>Left click / J</kbd> in the air</td><td><kbd>Y</kbd> after 3 or more <kbd>X</kbd>, while sprinting, or out of a dodge; bare hands only: the first <kbd>X</kbd> in the air</td></tr>
+  <tr class="s"><td>Air string. Its last blow spikes them down</td><td><kbd>Left click / J</kbd> in the air, then <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd>. With a weapon, end it with <kbd>Right click / K</kbd> to spike them</td><td><kbd>X</kbd> in the air, then <kbd>X</kbd> or <kbd>Y</kbd>. With a weapon, end it with <kbd>Y</kbd> to spike them</td></tr>
+  <tr class="s"><td>Stomp: straight down, hitting everyone around where you land. With a katana, Falling Moon; with a staff, Cyclone, which spins round you first; with dual blades, Shadow Fang, a dive forward that runs one foe through</td><td><kbd>Right click / K</kbd> in the air, with no string going</td><td><kbd>Y</kbd> in the air, with no string going</td></tr>
+  <tr class="s"><td>Izuna Drop (bare hands only), once 5 blows of an air string have landed</td><td><kbd>Right click / K</kbd>, still in the air close to them</td><td><kbd>Y</kbd>, still in the air close to them</td></tr>
+  <tr class="s"><td>Hit a foe spiked into the floor (once)</td><td><kbd>Left click / J</kbd> or <kbd>Right click / K</kbd>, close by</td><td><kbd>X</kbd> or <kbd>Y</kbd>, close by</td></tr>
+ </tbody></table>
+ <h3>Walls, roof edges and stone lanterns</h3>
+ <p class="s">On raids, alone or in a squad, and in the training yard. Not at home or in PvP. It takes a blow of your own that knocks him away, with bare hands or any weapon but a bow: often the heavy blow that ends a string. Brutes do not budge until their guard is broken. Brutes and rival ninjas live through any fall, and bosses never go over an edge.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Bounce him off a wall: he comes back to you reeling, open to one more hit. Once per string. Waist-high things do not count, and on a solo raid the thin walls of a house can break instead</td><td>Knock him into it, often with the last <kbd>Right click / K</kbd> of a string</td><td>Knock him into it, often with the last <kbd>Y</kbd> of a string</td></tr>
+  <tr class="s"><td>Send him off a roof or ledge. A fall of 6 m or more kills an ordinary guard and counts as an execution. A shorter one costs him much of his health and breaks his posture. Water holds him up</td><td>Knock him away or launch him within about 2 m of the edge</td><td>Knock him away or launch him within about 2 m of the edge</td></tr>
+  <tr class="s"><td>Set him alight on a stone lantern, with anyone right beside it. The same lantern works again after 20 seconds</td><td>Knock him into it, often with the last <kbd>Right click / K</kbd> of a string</td><td>Knock him into it, often with the last <kbd>Y</kbd> of a string</td></tr>
+ </tbody></table>
  <h3>Tools and healing</h3>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
-  <tr class="s"><td>Aim and throw a tool</td><td>Hold <kbd>G</kbd>, let go to throw</td><td>Hold <kbd>RT</kbd>, then hold <kbd>D-pad ↑</kbd> shuriken, <kbd>D-pad ←</kbd> smoke bomb or <kbd>D-pad →</kbd> firecracker; let go to throw</td></tr>
-  <tr class="s"><td>Stop aiming without throwing</td><td><kbd>Q / L</kbd> or <kbd>Shift / R-Shift</kbd></td><td><kbd>LB</kbd> or <kbd>B</kbd></td></tr>
-  <tr class="s"><td>Choose the next tool</td><td><kbd>V</kbd>, or <kbd>Wheel ↑</kbd> <kbd>Wheel ↓</kbd> when not locked on</td><td><kbd>D-pad ←</kbd> <kbd>D-pad →</kbd> when not locked on</td></tr>
+  <tr class="s"><td>Take a shuriken, smoke bomb or firecracker in hand. It stays there until you put it away, change weapon or run out</td><td><kbd>V</kbd>; again for the next kind, after the last none</td><td>Hold <kbd>RT</kbd> + <kbd>D-pad ↑</kbd> shuriken, <kbd>D-pad ←</kbd> smoke bomb or <kbd>D-pad →</kbd> firecracker; the same again puts it away</td></tr>
+  <tr class="s"><td>Aim and throw it</td><td>Hold <kbd>B</kbd> with it in hand, let go to throw. <kbd>G</kbd> does the same, in hand or not</td><td>Hold <kbd>RB</kbd> with it in hand, let go to throw</td></tr>
+  <tr class="s"><td>Stop aiming without throwing</td><td><kbd>Q / L</kbd> or <kbd>R</kbd></td><td><kbd>LB</kbd> or <kbd>B</kbd></td></tr>
+  <tr class="s"><td>Change to the next kind</td><td><kbd>V</kbd>, or <kbd>Wheel ↑</kbd> <kbd>Wheel ↓</kbd> when not locked on</td><td><kbd>D-pad →</kbd> when not locked on</td></tr>
   <tr class="s"><td>Use your healing item</td><td>Tap <kbd>H</kbd></td><td>Hold <kbd>RT</kbd>, tap <kbd>D-pad ↓</kbd></td></tr>
-  <tr class="s"><td>Healing menu: choose potion, bandages or splints (not at the hideout)</td><td>Hold <kbd>H</kbd>; <kbd>←</kbd> <kbd>→</kbd> or <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> choose; let go to set it</td><td>Hold <kbd>RT</kbd>, hold <kbd>D-pad ↓</kbd>; <kbd>D-pad ←</kbd> <kbd>D-pad →</kbd> choose; <kbd>D-pad ↓</kbd> sets it; let go of <kbd>RT</kbd> to close</td></tr>
+  <tr class="s"><td>Healing menu: choose potion, bandages, splints or, on a raid, torn cloth (not at the hideout)</td><td>Hold <kbd>H</kbd>; <kbd>←</kbd> <kbd>→</kbd> or <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> choose; let go to set it</td><td>Hold <kbd>RT</kbd>, hold <kbd>D-pad ↓</kbd>; <kbd>D-pad ←</kbd> <kbd>D-pad →</kbd> choose; <kbd>D-pad ↓</kbd> sets it; let go of <kbd>RT</kbd> to close</td></tr>
+  <tr class="s"><td>Tear a strip off your clothes and bind yourself (on a raid). It stops bleeding, and holds a sprained leg or hurt arm for 60 s; a bandage mends it for good</td><td>Choose Torn cloth on the healing menu, then tap <kbd>H</kbd> and stand still. With nothing chosen there, or none of it left, <kbd>H</kbd> does it by itself when your pack has nothing to bind you with</td><td>Choose Torn cloth on the healing menu, then hold <kbd>RT</kbd>, tap <kbd>D-pad ↓</kbd> and stand still. With nothing chosen there, or none of it left, the same buttons do it by themselves when your pack has nothing to bind you with</td></tr>
  </tbody></table>
  <h3>Ninjutsu</h3>
  <p class="s">Cast on raids and in the training yard. The seals of each jutsu show while you hold the button.</p>
@@ -111,7 +164,7 @@
   <tr class="s"><td>Quest log: all, raid, contracts, story, hidden</td><td><kbd>U</kbd></td><td><kbd>Not bound</kbd></td></tr>
   <tr class="s"><td>Menu and settings</td><td><kbd>Tab</kbd></td><td><kbd>Start</kbd>; on a raid <kbd>Start</kbd>, then <kbd>Back</kbd></td></tr>
   <tr class="s"><td>Skip a cutscene, once it has begun</td><td><kbd>Space</kbd>, <kbd>Left click / J</kbd> or <kbd>E</kbd></td><td><kbd>A</kbd> or <kbd>X</kbd></td></tr>
-  <tr class="s"><td>Training yard and prologue: start over</td><td><kbd>R</kbd></td><td>Keyboard only</td></tr>
+  <tr class="s"><td>Training yard and prologue: start over</td><td><kbd>P</kbd></td><td>Keyboard only</td></tr>
   <tr class="s"><td>Sound on or off</td><td><kbd>M</kbd></td><td>Keyboard only; volumes are in Settings, Audio</td></tr>
   <tr class="s"><td>Debug window: compact, full, off</td><td><kbd>F3</kbd> or <kbd>`</kbd></td><td>Keyboard only; also in Settings, Graphics</td></tr>
  </tbody></table>
@@ -135,8 +188,8 @@
  <p class="lead">Jutsu are signed with hand seals; tools and throwables sit on the item buttons.</p>
  <div class="grid">
   <div class="card s"><h4>Hand seals</h4><p>Hold the ninjutsu button (<kbd>Z</kbd> or <kbd>LT</kbd>) and sign the seals with the D-pad or arrow keys. Each direction is a hand sign: <b>↑</b> Bird 酉, <b>→</b> Dog 戌, <b>↓</b> Snake 巳, <b>←</b> Rat 子. Your clan's jutsu and buff are signed the same way.</p></div>
-  <div class="card s"><h4>Tools and throwables</h4><p>On a controller, hold <kbd>RT</kbd>, then hold the D-pad to aim and let go to throw: up is the shuriken, left the smoke bomb, right the firecracker. <kbd>RT</kbd> and down heals. On a keyboard, hold <kbd>G</kbd> to aim and let go to throw; <kbd>V</kbd> picks the next tool. Block or dodge to stop without throwing. A setting switches this to press once to aim, light attack to throw.</p></div>
-  <div class="card s"><h4>Menu and camera</h4><p><kbd>Tab</kbd> or <kbd>Start</kbd> opens the menu. On a raid <kbd>Start</kbd> opens the world map; press <kbd>Back</kbd> there for the menu. On a keyboard the arrow keys turn the camera too.</p></div>
+  <div class="card s"><h4>Tools and throwables</h4><p>On a controller, <kbd>RT</kbd> and the D-pad take one in hand: up is the shuriken, left the smoke bomb, right the firecracker, and the same again puts it away. Then hold <kbd>RB</kbd> to aim and let go to throw. <kbd>RT</kbd> and down heals. On a keyboard, <kbd>V</kbd> takes the next one in hand and <kbd>B</kbd> aims it, or hold <kbd>G</kbd> at any time. With nothing in hand, <kbd>RB</kbd> or <kbd>B</kbd> aims the bow. Block or dodge to stop without throwing. A setting switches this to press once to aim, light attack to throw.</p></div>
+  <div class="card s"><h4>Menu and camera</h4><p><kbd>Tab</kbd> or <kbd>Start</kbd> opens the menu. On a raid <kbd>Start</kbd> opens the world map; press <kbd>Back</kbd> there for the menu. On a keyboard the arrow keys turn the camera too. <kbd>Y</kbd> or <kbd>D-pad ←</kbd> puts the camera over your other shoulder.</p></div>
  </div>
 </div></section>
 </main>
@@ -149,6 +202,8 @@ put('basics-list', cards([
   ['The hideout', 'Your home base. Store gear in the stash, buy and sell with the traders, set your techniques and loadout, and pick a raid from the mission board. Your clan master’s shrine is on the hill behind it.'],
   ['Raids', 'Pick a map, drop in, fight and loot. Whatever you carry out is yours; fall in a raid and you lose what you brought. Get out through an extraction point before time runs out.'],
   ['Co-op', 'Team up through the online lobbies (US East or US West). Your squad drops into the same raid on a shared server and fights side by side.'],
+  ['Fighting types', 'Your bare hands fight with one of five types: Mantis, Ox, Tiger, Crane or Dragon. Pick yours in the stash, under Techniques, and put the moves you learn in its slots. It counts in every raid, alone or in a squad, and for your own ninja in PvP.'],
+  ['Katana, staff and dual blades', 'These fight by the same rules as your bare hands: strings that open with a push toward or away from them, high and low blows, a launcher, a charged blow, and blows that cost no stamina. Each has its own strings: the staff reaches furthest and swings widest, and the dual blades are the quickest, with the shortest reach. Put their techniques in their slots in the stash.'],
   ['Ryo', 'The money of the game. Earn it from loot, contracts, quests and selling; spend it on gear, scrolls and paying your way out of some maps.'],
   ['Clans', 'Pick one of six clans when you make your ninja (or on your first visit to the shrine). Each has its own jutsu, trait, passives and buff, taught as your rank grows.'],
   ['The arena', 'PvP has its own fighters, arenas and modes: 1 v 1, 2 v 2, Free for All, an Arcade tower and more, against the AI or other players.'],

@@ -4,7 +4,7 @@ window.ARCS = {
   {
    "name": "Village of Cut Marks",
    "text": "A ninja village that was left to the rain. Its streets are under water, its banners are torn, and the village mark is scratched out everywhere. Rope bridges and planks join the roofs, the hills round three sides look down into it, and the cloaks who left it have come back to use it as a base.",
-   "boss": "Kurogiri, the Cloak Without a Village",
+   "boss": "Korvus, the Cloak Without a Village",
    "arc": "The Drifting Cloaks",
    "chapter": 4,
    "province": "The Lantern Coast"
@@ -12,7 +12,7 @@ window.ARCS = {
   {
    "name": "Rustline Yard",
    "text": "A deserted train yard under a cliff: dead cars on seven tracks, freight sheds and a roundhouse on the flat, the old station and the workers' flats up the hill. One lit train still waits to leave.",
-   "boss": "Tobari, the Fare Inspector",
+   "boss": "Tommy, the Fare Inspector",
    "arc": "The Last Train Out",
    "chapter": 4,
    "province": "The Iron North"
@@ -20,7 +20,7 @@ window.ARCS = {
   {
    "name": "Thousand-Wick Valley",
    "text": "A river valley on a summer night. Every road is hung with lanterns and walked by the Lantern Corps; everything off the road is dark, and not empty. Three bridges cross the river, and the Wick Tower's flame can be seen from anywhere.",
-   "boss": "Akariha, Keeper of the Last Wick",
+   "boss": "Andrew, Keeper of the Last Wick",
    "arc": "Keeper of the Last Wick",
    "chapter": 5,
    "province": "The Heartlands"
@@ -28,7 +28,7 @@ window.ARCS = {
   {
    "name": "Five Brush Ridge",
    "text": "A mountain school in the mist, white walls and black pines. Five walled courts, each its own color, stand in a ring round the Scriptorium: go round either way, or cut through the middle under the covered walkways.",
-   "boss": "Moyan, the Broken Seal",
+   "boss": "Marek, the Broken Seal",
    "arc": "The Broken Seal",
    "chapter": 5,
    "province": "The High East"
@@ -36,7 +36,7 @@ window.ARCS = {
   {
    "name": "Peach Cloud Mountain",
    "text": "The home of the Monkey King, in bright summer: two hills facing each other over a flat river valley. The cloud palace stands at the top of one and the waterfall comes down the other, with tall stone pillars standing across the river between them.",
-   "boss": "Wukong, the Monkey King",
+   "boss": "LeRoy, the Monkey King",
    "arc": "The Stolen Peaches",
    "chapter": 5,
    "province": "The High East"
@@ -44,7 +44,7 @@ window.ARCS = {
   {
    "name": "Court of Six Seals",
    "text": "The old meeting ground of the six clans, in spring: six walled gardens round a plain white court, every other one a hill under a cliff. Each clan keeps its own garden its own way, and all six gates open on the court.",
-   "boss": "Inkei, Witness of Six Seals",
+   "boss": "Ignacio, Witness of Six Seals",
    "arc": "Witness of Six Seals",
    "chapter": 5,
    "province": "The High East"
@@ -52,15 +52,15 @@ window.ARCS = {
   {
    "name": "The Drum Below",
    "text": "The last stretch of road before the underworld, held by oni. One side is frozen, the other burns, and a black ridge runs between them under a wall of rock: two narrow passes, the great oni gate, and the bone yard at its end.",
-   "boss": "Drum Oni",
-   "arc": "The Gate at Gokumon-yama",
+   "boss": "Drazan",
+   "arc": "The Gate at Black Rock",
    "chapter": 6,
    "province": "The Lantern Coast"
   },
   {
    "name": "Red Moon Pass",
    "text": "The only road north, deep in snow. A toll wall cuts the pass in two: go through the gate, over it on the Moon Bridge, or along the river ice that runs under it. Everyone on the slopes can see you in the valley.",
-   "boss": "Shirokiba, the Winter Tollkeeper",
+   "boss": "Scott, the Winter Tollkeeper",
    "arc": "The Winter Toll",
    "chapter": 6,
    "province": "The Iron North"
@@ -68,7 +68,7 @@ window.ARCS = {
   {
    "name": "The Graveyard Blocks",
    "text": "A downtown at three in the morning, deep in snow: cold stores and a night market by the frozen canal, an elevated tram line, and an office tower and shops up the hill. Everything is shut, and someone is at work in every building.",
-   "boss": "Shiguredo, the Switchman",
+   "boss": "Stan, the Switchman",
    "arc": "The Night Shift",
    "chapter": 6,
    "province": "The Iron North"
@@ -76,7 +76,7 @@ window.ARCS = {
   {
    "name": "Stillwater",
    "text": "A lake town at the time of a fox wedding, in autumn. The east shore is bright, busy and full of masks; the west shore is the same town, long ruined, street for street. A red bridge crosses by the shrine island in the middle of the lake, watched from both ends; the water is open to anyone who will wade it.",
-   "boss": "Kagetsune, the Mirror Envoy",
+   "boss": "Klark, the Mirror Envoy",
    "arc": "The Mirror Envoy",
    "chapter": 6,
    "province": "The High East"
@@ -84,7 +84,7 @@ window.ARCS = {
   {
    "name": "Relay Quarry",
    "text": "A working rock quarry deep in snow, taken over by the masked Signal Guard. The blast field in the middle is the shortest way to anywhere, and the most watched; the Beacon turns over it all from the hill.",
-   "boss": "Nullcrest, the Blind Beacon",
+   "boss": "Rider Zero-Vex, the Blind Beacon",
    "arc": "The Blind Beacon",
    "chapter": 7,
    "province": "The Iron North"
@@ -92,7 +92,7 @@ window.ARCS = {
   {
    "name": "Skybreaker Mesas",
    "text": "Orange rock country under a wide sky, where fighters from every province have come for the yearly tournament. Flat, open ground round the edges; five flat-topped mesas in the middle, joined at their tops by stone arches, with the ring on the highest. You can see it from anywhere, and whoever holds the tops can see you.",
-   "boss": "Gorai, the Unbroken Champion",
+   "boss": "Garrin, the Unbroken Champion",
    "arc": "The Summit Tournament",
    "chapter": 7,
    "province": "The High East"
@@ -100,7 +100,7 @@ window.ARCS = {
  ],
  "bosses": [
   [
-   "Drum Oni",
+   "Drazan",
    4150,
    "The Drum Below"
   ],
@@ -110,47 +110,47 @@ window.ARCS = {
    "under The Drum Below"
   ],
   [
-   "Kurogiri, the Cloak Without a Village",
+   "Korvus, the Cloak Without a Village",
    4800,
    "Village of Cut Marks"
   ],
   [
-   "Akito, Keeper of the Oath",
+   "Alex, Keeper of the Oath",
    3900,
    "under Village of Cut Marks"
   ],
   [
-   "Shirokiba, the Winter Tollkeeper",
+   "Scott, the Winter Tollkeeper",
    4700,
    "Red Moon Pass"
   ],
   [
-   "Shiguredo, the Switchman",
+   "Stan, the Switchman",
    4000,
    "The Graveyard Blocks"
   ],
   [
-   "Nullcrest, the Blind Beacon",
+   "Rider Zero-Vex, the Blind Beacon",
    4500,
    "Relay Quarry"
   ],
   [
-   "Tobari, the Fare Inspector",
+   "Tommy, the Fare Inspector",
    4300,
    "Rustline Yard"
   ],
   [
-   "Akariha, Keeper of the Last Wick",
+   "Andrew, Keeper of the Last Wick",
    4400,
    "Thousand-Wick Valley"
   ],
   [
-   "Moyan, the Broken Seal",
+   "Marek, the Broken Seal",
    4600,
    "Five Brush Ridge"
   ],
   [
-   "Wukong, the Monkey King",
+   "LeRoy, the Monkey King",
    5850,
    "Peach Cloud Mountain"
   ],
@@ -160,27 +160,27 @@ window.ARCS = {
    "under Peach Cloud Mountain"
   ],
   [
-   "Kagetsune, the Mirror Envoy",
+   "Klark, the Mirror Envoy",
    4600,
    "Stillwater"
   ],
   [
-   "Kagetsune’s Reflection",
+   "Klark’s Reflection",
    3800,
    "under Stillwater"
   ],
   [
-   "Gorai, the Unbroken Champion",
+   "Garrin, the Unbroken Champion",
    5600,
    "Skybreaker Mesas"
   ],
   [
-   "Shoma, Keeper of the First Ring",
+   "Bram, Keeper of the First Ring",
    4200,
    "under Skybreaker Mesas"
   ],
   [
-   "Inkei, Witness of Six Seals",
+   "Ignacio, Witness of Six Seals",
    5200,
    "Court of Six Seals"
   ]
@@ -191,7 +191,7 @@ window.ARCS = {
    "chapter": 4,
    "list": [
     [
-     "Tetsumori",
+     "Tomaz",
      "鉄",
      "water",
      true
@@ -203,37 +203,37 @@ window.ARCS = {
    "chapter": 4,
    "list": [
     [
-     "Tobari",
+     "Tommy",
      "切",
      "wind",
      true
     ],
     [
-     "Shibato",
+     "Shiko",
      "柴",
      "wind",
      false
     ],
     [
-     "Kurose",
+     "Kai",
      "走",
      "thunder",
      false
     ],
     [
-     "Tomoya",
+     "Trevor",
      "拳",
      "fire",
      false
     ],
     [
-     "Naruse",
+     "Nate",
      "修",
      "water",
      false
     ],
     [
-     "Senao",
+     "Sonny",
      "音",
      "wind",
      false
@@ -245,37 +245,37 @@ window.ARCS = {
    "chapter": 4,
    "list": [
     [
-     "Kurogiri",
+     "Korvus",
      "霧",
      "wind",
      true
     ],
     [
-     "Haruto",
+     "Hank",
      "陽",
      "wind",
      false
     ],
     [
-     "Ren",
+     "Remmy",
      "蓮",
      "fire",
      false
     ],
     [
-     "Akito",
+     "Alex",
      "暁",
      "water",
      false
     ],
     [
-     "Daichi",
+     "Darius",
      "大",
      "fire",
      false
     ],
     [
-     "Shun",
+     "Shane",
      "瞬",
      "thunder",
      false
@@ -287,7 +287,7 @@ window.ARCS = {
    "chapter": 5,
    "list": [
     [
-     "Inkei",
+     "Ignacio",
      "証",
      "thunder",
      true
@@ -299,37 +299,37 @@ window.ARCS = {
    "chapter": 5,
    "list": [
     [
-     "Akariha",
+     "Andrew",
      "燭",
      "fire",
      true
     ],
     [
-     "Nagise",
+     "Nigel",
      "凪",
      "water",
      false
     ],
     [
-     "Akatsuyu",
+     "Adam",
      "熾",
      "fire",
      false
     ],
     [
-     "Isahaya",
+     "Issiah",
      "葦",
      "wind",
      false
     ],
     [
-     "Yukiori",
+     "Yang",
      "雪",
      "water",
      false
     ],
     [
-     "Raizen",
+     "Ray",
      "鳴",
      "thunder",
      false
@@ -341,37 +341,37 @@ window.ARCS = {
    "chapter": 5,
    "list": [
     [
-     "Moyan",
+     "Marek",
      "印",
      "water",
      true
     ],
     [
-     "Chiye",
+     "Charlie",
      "赤",
      "fire",
      false
     ],
     [
-     "Lanchuan",
+     "Liam",
      "瀾",
      "water",
      false
     ],
     [
-     "Qinglin",
+     "Quinn",
      "林",
      "wind",
      false
     ],
     [
-     "Sujin",
+     "Sunnie",
      "金",
      "thunder",
      false
     ],
     [
-     "Yanshi",
+     "Zander",
      "岩",
      "water",
      false
@@ -383,49 +383,49 @@ window.ARCS = {
    "chapter": 5,
    "list": [
     [
-     "Wukong",
+     "LeRoy",
      "猿",
      "wind",
      true
     ],
     [
-     "Iron Marshal",
+     "Ivan",
      "鉄",
      "thunder",
      false
     ],
     [
-     "White Ape Sage",
+     "Wise Ape",
      "仙",
      "water",
      false
     ],
     [
-     "Six-Eared Shadow",
+     "Julian",
      "影",
      "wind",
      false
     ],
     [
-     "Peach Scout",
+     "Paco",
      "桃",
      "fire",
      false
     ],
     [
-     "Vine Skulker",
+     "Vince",
      "蔓",
      "wind",
      false
     ],
     [
-     "Reed Archer",
+     "Reed",
      "葦",
      "water",
      false
     ],
     [
-     "Stormcrag Archer",
+     "Craig",
      "嵐",
      "thunder",
      false
@@ -437,37 +437,37 @@ window.ARCS = {
    "chapter": 6,
    "list": [
     [
-     "Shiguredo",
+     "Stan",
      "転",
      "thunder",
      true
     ],
     [
-     "Fuyuma",
+     "Finn",
      "冬",
      "water",
      false
     ],
     [
-     "Ameki",
+     "Andy",
      "雨",
      "wind",
      false
     ],
     [
-     "Tsugio",
+     "Toby",
      "継",
      "fire",
      false
     ],
     [
-     "Rento",
+     "Rory",
      "蓮",
      "thunder",
      false
     ],
     [
-     "Masaki",
+     "Max",
      "柾",
      "wind",
      false
@@ -479,37 +479,37 @@ window.ARCS = {
    "chapter": 6,
    "list": [
     [
-     "Shirokiba",
+     "Scott",
      "牙",
      "wind",
      true
     ],
     [
-     "Hibana",
+     "Herb",
      "牙",
      "fire",
      false
     ],
     [
-     "Tsukishiro",
+     "Tobi",
      "月",
      "water",
      false
     ],
     [
-     "Junrei",
+     "Jordan",
      "鈴",
      "thunder",
      false
     ],
     [
-     "Hayase",
+     "Henry",
      "狼",
      "wind",
      false
     ],
     [
-     "Utsuro",
+     "Uris",
      "繭",
      "fire",
      false
@@ -521,7 +521,7 @@ window.ARCS = {
    "chapter": 6,
    "list": [
     [
-     "Kagetsune",
+     "Klark",
      "鏡",
      "wind",
      true
@@ -529,47 +529,47 @@ window.ARCS = {
    ]
   },
   {
-   "arc": "The Gate at Gokumon-yama",
+   "arc": "The Gate at Black Rock",
    "chapter": 6,
    "list": [
     [
-     "Drum Oni",
+     "Drazan",
      "鼓",
      "fire",
      true
     ],
     [
-     "Aka Oni",
+     "Karmine",
      "赤",
      "fire",
      false
     ],
     [
-     "Ao Oni",
+     "Azor",
      "青",
      "water",
      false
     ],
     [
-     "Hannya Kijo",
+     "Malina",
      "般",
      "thunder",
      false
     ],
     [
-     "Frost Oni",
+     "Moros",
      "霜",
      "water",
      false
     ],
     [
-     "Ember Oni",
+     "Cinderan",
      "炎",
      "fire",
      false
     ],
     [
-     "Eclipse Oni",
+     "Noxen",
      "蝕",
      "thunder",
      false
@@ -581,37 +581,37 @@ window.ARCS = {
    "chapter": 7,
    "list": [
     [
-     "Nullcrest",
+     "Rider Zero-Vex",
      "灯",
      "fire",
      true
     ],
     [
-     "Voltwing",
+     "Volt-Crest",
      "電",
      "thunder",
      false
     ],
     [
-     "Kilnhorn",
+     "Forge-Fang",
      "炉",
      "fire",
      false
     ],
     [
-     "Tideglass",
+     "Brine-Gear",
      "潮",
      "water",
      false
     ],
     [
-     "Vesperwing",
+     "Dusk-Drive",
      "翼",
      "wind",
      false
     ],
     [
-     "Sunborer",
+     "Helio-Pulse",
      "陽",
      "fire",
      false
@@ -623,37 +623,37 @@ window.ARCS = {
    "chapter": 7,
    "list": [
     [
-     "Gorai",
+     "Garrin",
      "剛",
      "thunder",
      true
     ],
     [
-     "Takeru",
+     "Tallow",
      "猛",
      "thunder",
      false
     ],
     [
-     "Isamu",
+     "Miso",
      "勇",
      "water",
      false
     ],
     [
-     "Shoma",
+     "Bram",
      "翔",
      "fire",
      false
     ],
     [
-     "Ryota",
+     "Ramen",
      "涼",
      "wind",
      false
     ],
     [
-     "Gakuto",
+     "Katsu",
      "岳",
      "water",
      false

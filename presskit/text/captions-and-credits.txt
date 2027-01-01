@@ -2,29 +2,29 @@ Ashen Bonds | Developer credit: narcomon
 
 Development screenshots
 
-castle-town.jpg (1920 × 1080) — A shinobi approaches the lantern-lit houses on a raid.
+castle-town.jpg (1920 × 1080) — A ninja walks up to the lantern-lit castle gate in Castle District.
 mission-board.jpg (2560 × 1440) — The mission board opens on a painted map of the country.
-frozen-lake.jpg (2560 × 1440) — A fighter channels jutsu on the ice at Frozen Lake.
-hideout.jpg (2559 × 1439) — A flowering tree overlooks the paths through the hideout.
-technique-tree.jpg (2528 × 1422) — The technique tree shows the skills a ninja can learn.
+frozen-lake.jpg (2560 × 1440) — Yuri and Damon trade blows in the snow beside Frozen Lake.
+hideout.jpg (2480 × 1395) — The great tree on the hideout’s square, with the trader’s shop behind it.
+technique-tree.jpg (2560 × 1440) — The technique tree shows the skills a ninja can learn.
 oboro-manor.jpg (2560 × 1440) — An aerial exchange inside Oboro Manor.
-character-editor.jpg (2556 × 1420) — The character editor displays clothing slots and color choices.
-woodland.jpg (1920 × 1080) — A ninja takes cover among the trees in a foggy raid.
-herbalist.jpg (2558 × 1439) — The herbalist’s shop lists medicine and supplies.
-canal.jpg (2560 × 1440) — A water technique erupts beside the canal during an arena fight.
+character-editor.jpg (2560 × 1440) — The character editor displays clothing slots and color choices.
+woodland.jpg (1920 × 1080) — A ninja follows the path through the bamboo of Signal Grove.
+herbalist.jpg (2560 × 1440) — The herbalist’s shop lists medicine and supplies.
+canal.jpg (2560 × 1440) — Kieran throws a fireball at Maren on the Lantern Canal.
 
 Artwork
 
 ashen-bonds-logo.png — Game logo, transparent background.
 eclipse-key-art.png — Illustrated key art. Two ninja duel on a bridge beneath an eclipse.
-sumibana.png — Sumibana clan emblem.
-kawasemi.png — Kawasemi clan emblem.
-inazuchi.png — Inazuchi clan emblem.
-sorahane.png — Sorahane clan emblem.
-roburesu.png — Roburesu clan emblem.
-shirotae.png — Shirotae clan emblem.
+sumibana.png — InferKnos clan emblem.
+kawasemi.png — Neptunians clan emblem.
+inazuchi.png — Volters clan emblem.
+sorahane.png — High Guards clan emblem.
+roburesu.png — Shaderz clan emblem.
+shirotae.png — Threadheads clan emblem.
 
 Footage
 
-arena-exchange.gif — A three-second arena exchange from a development build. Silent loop.
+arena-exchange.gif — A three-second arena exchange on the Lantern Canal. Silent loop.
 Game video linked from itch.io — https://www.youtube.com/watch?v=MYdzhqagtys

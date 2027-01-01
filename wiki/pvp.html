@@ -11,7 +11,7 @@
 <body data-page="pvp.html">
 <header class="bar" id="bar"></header>
 <div class="hero" style="--pos:center 35%"><img src="img/pvp.webp" alt="Three Ashen Bonds fighters before an arena where two ninja duel under a red eclipse" width="1024" height="1536">
- <div class="cap"><div class="wrap"><h1>PvP</h1><p>Pick a fighter or bring your own ninja, and fight the AI, friends on one screen, or players online.</p></div></div></div>
+ <div class="cap"><div class="wrap"><h1>PvP</h1><p>Pick a fighter or bring your own ninja, and fight the AI or a friend on one screen. Or pick a fighter and play online with your co-op lobby.</p></div></div></div>
 <div class="find"><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><span class="none" id="none">Nothing matches.</span></div>
 <main>
 <section id="rules"><div class="wrap">
@@ -23,9 +23,14 @@
 <section id="modes"><div class="wrap">
  <h2>Modes</h2>
  <div class="grid" id="mode-list" style="margin-top:18px"></div>
+ <h3>Playing online</h3>
+ <p class="s">Up to four players from the same co-op lobby. The host opens the PvP menus and invites the others. Once you say yes, the host’s PvP menus open on your screen and follow theirs.</p>
+ <p class="s">The host picks the mode, the arena, the colours and the match options. Everyone picks their own fighter, all at the same time, from those they have unlocked, and two players can play the same one. Your own ninja can’t play online. If the host presses FIGHT before everyone is ready, the game warns them, and a second press starts anyway. In a mode with no room for everyone, the last to join sit out.</p>
+ <p class="s">After a match, a rematch starts once everyone has pressed it. Character select takes everyone back there together, and Ring room leaves.</p>
+ <p class="s">Players who joined fight as the host does, on the ground and in the air, with every move on the same buttons: strings, launchers, grabs, dodges, smoke steps, break-falls, ninja stars, jutsu and the Super Attack.</p>
 </div></section>
 
-<section id="fight"><div class="wrap split">
+<section id="fight"><div class="wrap split long">
  <div>
   <h2>How a fight works</h2>
   <div class="grid" id="fight-list" style="margin-top:18px;grid-template-columns:minmax(0,1fr)"></div>
@@ -40,14 +45,17 @@
  <p class="s">The camera follows the fight by itself.</p>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Move</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td><kbd>Left stick</kbd></td></tr>
-  <tr class="s"><td>Walk or jog</td><td><kbd>Caps</kbd> switches</td><td>Push <kbd>Left stick</kbd> a little to walk, further to jog</td></tr>
+  <tr class="s"><td>Walk or run</td><td>You always run: no walking on the keyboard</td><td>Push <kbd>Left stick</kbd> a little to walk, further to run</td></tr>
   <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift / R-Shift</kbd></td><td><kbd>L3</kbd> switches it on, until you stop</td></tr>
   <tr class="s"><td>Sprint without holding</td><td>Controller only</td><td><kbd>L3</kbd>, or your own button <kbd>Not bound</kbd></td></tr>
   <tr class="s"><td>Jump (again in the air: double jump)</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
-  <tr class="s"><td>Side dash</td><td><kbd>Space</kbd>, then <kbd>Space</kbd> again and hold, pushing to a side</td><td><kbd>A</kbd>, then <kbd>A</kbd> again and hold, <kbd>Left stick</kbd> to a side</td></tr>
-  <tr class="s"><td>Back hop</td><td>The same, pushing away from them</td><td>The same, <kbd>Left stick</kbd> away from them</td></tr>
-  <tr class="s"><td>Ninja Move (shakes off a homing jutsu)</td><td>The same, pushing toward them</td><td>The same, <kbd>Left stick</kbd> toward them</td></tr>
-  <tr class="s"><td>Crouch (under high blows)</td><td>Hold <kbd>C</kbd></td><td>Hold <kbd>RT</kbd></td></tr>
+  <tr class="s"><td>Dodge the way you push: one press, one dodge</td><td><kbd>R</kbd></td><td><kbd>B</kbd></td></tr>
+  <tr class="s"><td>Keep dodging, one after another</td><td>Hold <kbd>R</kbd> and push <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td>Hold <kbd>B</kbd> and push <kbd>Left stick</kbd></td></tr>
+  <tr class="s"><td>Side dash (held: dash, then slide, by turns)</td><td><kbd>R</kbd>, pushing to a side</td><td><kbd>B</kbd>, <kbd>Left stick</kbd> to a side</td></tr>
+  <tr class="s"><td>Back flip</td><td><kbd>R</kbd>, pushing away from them or not at all</td><td><kbd>B</kbd>, <kbd>Left stick</kbd> away from them or let go</td></tr>
+  <tr class="s"><td>Ninja Move (shakes off a homing jutsu)</td><td>In the air: <kbd>R</kbd>, pushing toward them</td><td>In the air: <kbd>B</kbd>, <kbd>Left stick</kbd> toward them</td></tr>
+  <tr class="s"><td>Perfect dodge: out of smoke behind whoever struck at you (uses a smoke step)</td><td><kbd>R</kbd> just before the blow lands</td><td><kbd>B</kbd> just before the blow lands</td></tr>
+  <tr class="s"><td>Crouch: high blows thrown on the ground miss you (not while you guard)</td><td>Hold <kbd>C</kbd></td><td>Hold <kbd>RT</kbd></td></tr>
   <tr class="s"><td>Lock on (Free for All and 2 v 2: again for the next fighter)</td><td><kbd>Middle click / F</kbd></td><td><kbd>R3</kbd></td></tr>
   <tr class="s"><td>Switch target (locked on)</td><td><kbd>Wheel ↑</kbd> <kbd>Wheel ↓</kbd></td><td><kbd>D-pad ←</kbd> <kbd>D-pad →</kbd></td></tr>
  </tbody></table>
@@ -58,31 +66,39 @@
   <tr class="s"><td>Kick (K)</td><td><kbd>Right click / K</kbd></td><td><kbd>Y</kbd></td></tr>
   <tr class="s"><td>Low punch or kick</td><td><kbd>S</kbd> + <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd>; or while crouched</td><td><kbd>Left stick ↓</kbd> + <kbd>X</kbd> or <kbd>Y</kbd>; or while crouched</td></tr>
   <tr class="s"><td>High punch</td><td><kbd>W</kbd> + <kbd>Left click / J</kbd></td><td><kbd>Left stick ↑</kbd> + <kbd>X</kbd></td></tr>
+  <tr class="s"><td>Toward and away blows, to open a string (where your fighting type has them)</td><td>Push toward or away from them + <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd></td><td><kbd>Left stick</kbd> toward or away from them + <kbd>X</kbd> or <kbd>Y</kbd></td></tr>
   <tr class="s"><td>Up launcher (uses chakra)</td><td><kbd>W</kbd> + <kbd>Right click / K</kbd></td><td><kbd>Left stick ↑</kbd> + <kbd>Y</kbd></td></tr>
   <tr class="s"><td>Launcher, after a blow lands (uses chakra)</td><td><kbd>Left click / J</kbd> + <kbd>Right click / K</kbd> together</td><td><kbd>X</kbd> + <kbd>Y</kbd> together</td></tr>
-  <tr class="s"><td>Charged blow (full: breaks a guard)</td><td>Hold <kbd>Right click / K</kbd> or <kbd>B</kbd>, let go; <kbd>Q / L</kbd> calls it off</td><td>Hold <kbd>Y</kbd> or <kbd>RB</kbd>, let go; <kbd>LB</kbd> calls it off</td></tr>
+  <tr class="s"><td>Charged blow (full: breaks a guard)</td><td>Hold <kbd>Right click / K</kbd>, let go; <kbd>Q / L</kbd> calls it off</td><td>Hold <kbd>Y</kbd>, let go; <kbd>LB</kbd> calls it off</td></tr>
   <tr class="s"><td>Grab (beats a guard)</td><td><kbd>Q / L</kbd> + <kbd>Left click / J</kbd> up close</td><td><kbd>LB</kbd> + <kbd>X</kbd> up close</td></tr>
+  <tr class="s"><td>Air string: go up after someone you launched. Its last blow spikes them down</td><td><kbd>Left click / J</kbd> in the air, then <kbd>Left click / J</kbd> or <kbd>Right click / K</kbd></td><td><kbd>X</kbd> in the air, then <kbd>X</kbd> or <kbd>Y</kbd></td></tr>
+  <tr class="s"><td>Jump out of a blow that landed (an air blow that lands gives you your second jump back)</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Stomp: straight down, hitting everyone around where you land</td><td><kbd>Right click / K</kbd> in the air, with no string going</td><td><kbd>Y</kbd> in the air, with no string going</td></tr>
+  <tr class="s"><td>Izuna Drop, once 5 blows of an air string have landed</td><td><kbd>Right click / K</kbd>, still in the air close to them</td><td><kbd>Y</kbd>, still in the air close to them</td></tr>
+  <tr class="s"><td>Hit a foe spiked into the floor (once)</td><td><kbd>Left click / J</kbd> or <kbd>Right click / K</kbd>, close by</td><td><kbd>X</kbd> or <kbd>Y</kbd>, close by</td></tr>
   <tr class="s"><td>Go after someone you blew away</td><td><kbd>Left click / J</kbd> while PURSUE shows</td><td><kbd>X</kbd> while PURSUE shows</td></tr>
  </tbody></table>
  <h3>Guarding</h3>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
-  <tr class="s"><td>Guard (middle and high blows)</td><td>Hold <kbd>Q / L</kbd></td><td>Hold <kbd>LB</kbd></td></tr>
-  <tr class="s"><td>Low guard (middle and low blows)</td><td>Hold <kbd>Q / L</kbd>, then <kbd>S</kbd></td><td>Hold <kbd>LB</kbd>, then <kbd>Left stick ↓</kbd></td></tr>
-  <tr class="s"><td>Smoke step, while you are being hit (3 charges)</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
-  <tr class="s"><td>Break-fall, as you land from a knock-away</td><td><kbd>Q / L</kbd></td><td><kbd>LB</kbd></td></tr>
+  <tr class="s"><td>Guard (middle and high blows), in the air too</td><td>Hold <kbd>Q / L</kbd></td><td>Hold <kbd>LB</kbd></td></tr>
+  <tr class="s"><td>Low guard (middle and low blows; a high one beats it)</td><td>Hold <kbd>Q / L</kbd>, then <kbd>S</kbd></td><td>Hold <kbd>LB</kbd>, then <kbd>Left stick ↓</kbd></td></tr>
+  <tr class="s"><td>Parry: turn a blow aside and throw them off</td><td><kbd>Q / L</kbd> just as it lands</td><td><kbd>LB</kbd> just as it lands</td></tr>
+  <tr class="s"><td>Smoke step, while you are being hit: out behind them (3 charges)</td><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Break-fall: roll straight up from a knock-away</td><td><kbd>Space</kbd> just as you land</td><td><kbd>A</kbd> just as you land</td></tr>
   <tr class="s"><td>Escape a grab</td><td><kbd>Left click / J</kbd> at once</td><td><kbd>X</kbd> at once</td></tr>
  </tbody></table>
  <h3>Ninja star and jutsu</h3>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
-  <tr class="s"><td>Ninja star (hold to charge it)</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
-  <tr class="s"><td>Jutsu ender, after a blow lands</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
-  <tr class="s"><td>Super Attack (last health bar, full chakra)</td><td><kbd>E</kbd> as the last blow of a string lands</td><td><kbd>B</kbd> as the last blow of a string lands</td></tr>
+  <tr class="s"><td>Ninja star (hold to charge it)</td><td><kbd>E</kbd></td><td><kbd>RB</kbd></td></tr>
+  <tr class="s"><td>Jutsu ender, after a blow lands</td><td><kbd>E</kbd></td><td><kbd>RB</kbd></td></tr>
+  <tr class="s"><td>Super Attack: your ultimate out of a combo (all 5 chakra bars)</td><td><kbd>E</kbd> as the last blow of a string lands</td><td><kbd>RB</kbd> as the last blow of a string lands</td></tr>
   <tr class="s"><td>First jutsu</td><td>Hold <kbd>Z</kbd> + <kbd>Left click / J</kbd></td><td>Hold <kbd>LT</kbd> + <kbd>X</kbd></td></tr>
   <tr class="s"><td>Second jutsu</td><td>Hold <kbd>Z</kbd> + <kbd>Right click / K</kbd></td><td>Hold <kbd>LT</kbd> + <kbd>Y</kbd></td></tr>
-  <tr class="s"><td>Dragon, on your last health bar</td><td>Hold <kbd>Z</kbd> + <kbd>C</kbd>; let go of <kbd>Z</kbd> to loose it</td><td>Hold <kbd>LT</kbd> + <kbd>B</kbd>; let go of <kbd>LT</kbd> to loose it</td></tr>
+  <tr class="s"><td>Ultimate (all 5 chakra bars)</td><td>Hold <kbd>Z</kbd> + <kbd>C</kbd>; let go of <kbd>Z</kbd> to loose it</td><td>Hold <kbd>LT</kbd> + <kbd>B</kbd>; let go of <kbd>LT</kbd> to loose it</td></tr>
   <tr class="s"><td>Charge chakra</td><td>Hold <kbd>Z</kbd>, standing still</td><td>Hold <kbd>LT</kbd>, standing still</td></tr>
  </tbody></table>
  <h3>Clashes and duels</h3>
+ <p class="s">Two blows thrown on the ground that meet at the same moment start a Ninja Clash: press the buttons as they come, and whoever gets the most right wins. After a clash, ordinary blows do not start another for 20 seconds; two full charged blows always do. Air blows and the Low Sweep never do. Any attacking jutsu of yours that meets a rival’s starts a Jutsu Clash, your ultimate dragon too: each right press pushes theirs back, and the winner’s jutsu hits 50% harder, up to 200 a hit. Buffs, summons and transformations do not clash. How a Ninja Rush you win ends goes by your chakra: 3 bars or more, the Izuna Drop; all 5, your ultimate; fewer, a kick. In 1 v 1 it is always the Izuna Drop.</p>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Clash and rush: press the button shown</td><td><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></td><td><kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd>, or <kbd>D-pad ←</kbd> <kbd>D-pad ↑</kbd> <kbd>D-pad →</kbd> <kbd>D-pad ↓</kbd></td></tr>
   <tr class="s"><td>Smoke Duel: press the button shown as its halves meet</td><td><kbd>Left click / J</kbd> or <kbd>Right click / K</kbd></td><td><kbd>X</kbd> or <kbd>Y</kbd></td></tr>
@@ -91,38 +107,56 @@
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Skip an opening or a cutscene</td><td><kbd>Space</kbd> or <kbd>Left click / J</kbd></td><td><kbd>A</kbd> or <kbd>X</kbd></td></tr>
   <tr class="s"><td>Pause: move list, settings, leave</td><td><kbd>Tab</kbd></td><td><kbd>Start</kbd></td></tr>
-  <tr class="s"><td>After it: the same match again, or Arcade’s next fight</td><td><kbd>Enter</kbd></td><td><kbd>A</kbd></td></tr>
-  <tr class="s"><td>After it: choose fighters</td><td><kbd>C</kbd></td><td><kbd>X</kbd></td></tr>
-  <tr class="s"><td>After it: leave</td><td><kbd>Esc</kbd> or <kbd>Backspace</kbd></td><td><kbd>Y</kbd></td></tr>
+  <tr class="s"><td>After it: the same match again, or Arcade’s next fight. Online: a rematch once everyone has pressed it; the next fight comes by itself</td><td><kbd>Enter</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>After it: choose fighters. Online: takes everyone back there together</td><td><kbd>C</kbd></td><td><kbd>X</kbd></td></tr>
+  <tr class="s"><td>After it: leave to the ring room</td><td><kbd>Esc</kbd> or <kbd>Backspace</kbd></td><td><kbd>Y</kbd></td></tr>
   <tr class="s"><td>Sound on or off</td><td><kbd>M</kbd></td><td>Keyboard only; volumes are in Settings, Audio</td></tr>
   <tr class="s"><td>Debug window: compact, full, off</td><td><kbd>F3</kbd> or <kbd>`</kbd></td><td>Keyboard only; also in Settings, Graphics</td></tr>
  </tbody></table>
  <h3>Training room</h3>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
-  <tr class="s"><td>Both back to your marks</td><td><kbd>R</kbd></td><td><kbd>Back</kbd></td></tr>
+  <tr class="s"><td>Both back to your marks</td><td><kbd>P</kbd></td><td><kbd>Back</kbd></td></tr>
   <tr class="s"><td>Partner stands still, or fights back</td><td><kbd>Tab</kbd>, then CPU Settings</td><td><kbd>D-pad ↑</kbd></td></tr>
   <tr class="s"><td>Chakra infinite, or as in a match</td><td><kbd>Tab</kbd>, then CPU Settings</td><td><kbd>D-pad ↓</kbd></td></tr>
  </tbody></table>
  <h3>Player 2 on the same screen</h3>
- <p class="s">On one keyboard and a controller, or two controllers. Whatever isn’t here is as for player 1.</p>
+ <p class="s">On one keyboard and a controller, or two controllers. Not while you are in a match online. Player 2 has every move above, on the same buttons as player 1, but for these. On the keyboard there is no mouse for player 2. Player 2 has no lock-on: their jutsu always aim themselves.</p>
  <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
   <tr class="s"><td>Join, in the PvP menus</td><td>Press any key, then <kbd>Enter</kbd></td><td>Press any button, then <kbd>A</kbd></td></tr>
-  <tr class="s"><td>Dodge (a smoke step while being hit)</td><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
-  <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift</kbd></td><td>Hold <kbd>RB</kbd> or <kbd>L3</kbd></td></tr>
-  <tr class="s"><td>Dragon, on your last health bar</td><td><kbd>Z</kbd> + <kbd>Space</kbd></td><td><kbd>LT</kbd> + <kbd>A</kbd></td></tr>
+  <tr class="s"><td>Ninja star (hold to charge it)</td><td><kbd>E</kbd></td><td><kbd>RB</kbd></td></tr>
+  <tr class="s"><td>Jutsu ender, after a blow lands</td><td><kbd>E</kbd></td><td><kbd>RB</kbd></td></tr>
+  <tr class="s"><td>Super Attack: your ultimate out of a combo (all 5 chakra bars)</td><td><kbd>E</kbd> as the last blow of a string lands</td><td><kbd>RB</kbd> as the last blow of a string lands</td></tr>
+  <tr class="s"><td>Crouch (under high blows; your punches and kicks go low)</td><td>Hold <kbd>C</kbd></td><td>Hold <kbd>RT</kbd></td></tr>
+  <tr class="s"><td>Sprint</td><td>Hold <kbd>Shift</kbd></td><td>Hold <kbd>L3</kbd></td></tr>
+  <tr class="s"><td>Ultimate (all 5 chakra bars)</td><td><kbd>Z</kbd> + <kbd>Space</kbd></td><td><kbd>LT</kbd> + <kbd>A</kbd></td></tr>
   <tr class="s"><td>Clash buttons</td><td><kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd></td><td><kbd>X</kbd> <kbd>Y</kbd> <kbd>B</kbd> <kbd>A</kbd></td></tr>
+  <tr class="s"><td>Pause: the move list is player 2’s fighter’s</td><td><kbd>Tab</kbd></td><td><kbd>Start</kbd></td></tr>
+ </tbody></table>
+ <h3>Online, in a match you joined</h3>
+ <p class="s">The host is player 1. You have every move above, on the same buttons, but no lock-on: your jutsu always aim themselves. The pause menu does not stop the fight, and its move list is your own fighter’s.</p>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Jutsu pressed during a blow</td><td>At once if that blow landed (your ultimate: the last blow of a string); if not, once you are free within half a second</td><td>At once if that blow landed (your ultimate: the last blow of a string); if not, once you are free within half a second</td></tr>
+ </tbody></table>
+ <h3>Online, in the PvP menus</h3>
+ <table class="stack"><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody>
+  <tr class="s"><td>Host: invite the next lobby member; with everyone in, let them all go</td><td><kbd>I</kbd></td><td><kbd>R3</kbd></td></tr>
+  <tr class="s"><td>Invited: join, or not now</td><td><kbd>Enter</kbd>; <kbd>Esc</kbd></td><td><kbd>A</kbd>; <kbd>B</kbd></td></tr>
+  <tr class="s"><td>Joined: ready, with the fighter you are on; the same again to choose again</td><td><kbd>Enter</kbd></td><td><kbd>A</kbd></td></tr>
+  <tr class="s"><td>Joined: go to your fighter, or change it once you are ready</td><td><kbd>F</kbd></td><td><kbd>X</kbd></td></tr>
+  <tr class="s"><td>Joined: leave the host’s PvP. If you are ready on the fighters’ screen, the first press only takes that back</td><td><kbd>Esc</kbd> twice within 5 seconds</td><td><kbd>B</kbd> twice within 5 seconds</td></tr>
+  <tr class="s"><td>Host: FIGHT while someone is still choosing</td><td><kbd>Enter</kbd> warns you; again within 5 seconds starts anyway</td><td><kbd>A</kbd> warns you; again within 5 seconds starts anyway</td></tr>
  </tbody></table>
 </div></section>
 
 <section id="arenas"><div class="wrap">
  <h2>Arenas</h2>
- <div class="grid" id="arena-list" style="margin-top:18px"></div>
+ <div class="grid tight" id="arena-list" style="margin-top:18px"></div>
 </div></section>
 
 <section id="fighters"><div class="wrap">
  <h2>Fighters</h2>
- <p class="lead">You start with twelve fighters, and the six clan masters, Yoshiro and Enma are free to everyone. More join as the story opens, or bring your own ninja. Each fighter below has two jutsu and a dragon; their element is their dragon's. Portraits, styles and jutsu are on the <a href="../fighters/index.html">fighters page</a>.</p>
- <div class="grid" id="fighter-list"></div>
+ <p class="lead">You start with twelve fighters, and the six clan masters, Yuri and Damon are free to everyone. More join as the story opens, or bring your own ninja (not online). Each fighter below has two jutsu and an ultimate, a dragon for most and a transformation for a few. Portraits, styles and jutsu are on the <a href="../fighters/index.html">fighters page</a>.</p>
+ <div class="grid tight" id="fighter-list"></div>
  <div id="arc-fighters" hidden></div>
 </div></section>
 </main>
@@ -144,10 +178,13 @@ put('mode-list', cards([
   ['Training', 'A partner who never goes down: health comes back, chakra and smoke steps stay full. Includes a seven-lesson PvP tutorial.'],
 ]));
 put('fight-list', [
-  ['Smoke step', 'Your escape: vanish out of a beating in a puff of smoke. You have three, and they come back on a cooldown; spend the last one and you wait for all three. Stepping out of a combo also heals some of what it took.'],
-  ['Chakra and jutsu', 'Stand still and hold <kbd>Z</kbd> or <kbd>LT</kbd> to charge chakra. Every fighter has two jutsu, and a dragon that only opens up on your last health bar. Nobody starts a round with a jutsu ready.'],
+  ['Smoke step', 'Your escape: press jump while you are being hit and vanish in a puff of smoke, out behind them. You have three, and they come back on a cooldown; spend the last one and you wait for all three. Stepping out of a combo also heals some of what it took.'],
+  ['Chakra and jutsu', 'Stand still and hold <kbd>Z</kbd> or <kbd>LT</kbd> to charge chakra. The gauge has five bars. Every fighter has two jutsu, and each costs one bar; the ones you hold to keep going burn more. Against one opponent, your jutsu aim themselves, no lock-on needed. In 2 v 2 and Free for All, lock on to pick who they go at. The ultimate, a dragon or a transformation, needs all five bars full and spends them all, whatever your health. Everyone starts every round with no chakra.'],
   ['Smoke Duel', 'Catch a foe in the air and it becomes a duel of reflexes: wait for the punch or kick cue to close, and press it the instant it says NOW. Too early and you’re out of that round.'],
-  ['Ninja Rush', 'Win a clash and you get a burst of punches and kicks on your foe.'],
+  ['High and low', 'Crouch and a high blow thrown on the ground goes over you, even in the middle of a crouched attack. Middle and low blows still hit you, and so do blows from the air. A low guard is not a duck: a high blow beats it, so let go of block to go under one. AI fighters duck too, more often at higher levels.'],
+  ['Ninja Clash', 'Two blows thrown on the ground that meet at the same moment start a clash: press the buttons as they come, and whoever gets the most right wins. After a clash, ordinary blows don’t start another for 20 seconds, but two full charged blows always do. Blows from the air never clash, and the Low Sweep goes through a blow instead. Online, if neither of the two is the host, they are thrown apart with no buttons to press.'],
+  ['Jutsu Clash', 'Any attacking jutsu of yours that meets a rival’s starts a clash, your ultimate dragon too: press the buttons as they come, and each right one pushes theirs back. The winner’s jutsu hits 50% harder, up to 200 a hit. Buffs, summons and transformations don’t clash. Online, there is no Jutsu Clash if neither of the two is the host.'],
+  ['Ninja Rush', 'Win a clash and you get a burst of punches and kicks on your foe. With three or four chakra bars it ends in the Izuna Drop, with all five in your ultimate, and with fewer in a kick. In 1 v 1 it always ends in the Izuna Drop.'],
   ['Combos and executions', 'Taking a hit breaks your combo string. Executions never kill; they take 20% of max health.'],
   ['Rounds', 'Each health bar is a round. Empty one and the round ends: the loser gets up on their next bar, and whoever is still standing keeps the health they have left. Buffs, debuffs and chakra are cleared every round.'],
 ].map(([t, p]) => `<div class="card s"><h4>${esc(t)}</h4><p>${p}</p></div>`).join(''));
@@ -156,19 +193,19 @@ put('arena-list', cards([
   ['Lantern Canal', 'A canal-side alley in the Lantern Quarter.'],
   ['Oboro Manor', 'Three storeys seen through an open front. Floorboards break under heavy blows and drop you a level; the inner walls break too.'],
   ["Founders' Falls", 'A pool between two great statues, with a shelf across the falls. A heavy blow there knocks you over the falls.'],
-  ['Frozen Lake', 'The ice of Shirayuki pass.'],
+  ['Frozen Lake', 'The ice of Whiteout Checkpoint.'],
   ['Shrine Grounds', 'The big arena for Free for All.'],
   ['Training Room', 'The open floor for practice and the tutorial.'],
 ]));
 const EL = { fire: ['Fire', '#d6452f'], water: ['Water', '#1aa6b7'], thunder: ['Lightning', '#8a5cd6'], wind: ['Wind', '#2f9e78'] };
-const F = [["Kagari", "篝", "fire"], ["Enji", "炎", "fire"], ["Mizuha", "水", "water"], ["Shizuku", "雫", "water"], ["Namiji", "波", "water"], ["Ganryu", "岩", "water"], ["Raiku", "雷", "thunder"], ["Inazu", "稲", "thunder"], ["Fuuka", "風", "wind"], ["Kazane", "颯", "wind"], ["Arashi", "嵐", "wind"], ["Tsumugi", "紡", "fire"], ["Yoshiro", "吉", "water"], ["Enma", "閻", "fire"], ["Ember Master", "炭", "fire"], ["River Master", "翠", "water"], ["Hammer Master", "雷", "thunder"], ["Sky Master", "羽", "wind"], ["Night Master", "盗", "wind"], ["Cloth Master", "白", "water"]];
-const card = ([n, k, e, boss]) => `<div class="card s" style="--c:${EL[e][1]};padding:14px"><span class="k" style="font-size:34px" aria-hidden="true">${k}</span><h4>${esc(n)}</h4><span class="tag">${EL[e][0]} dragon</span>${boss ? '<span class="tag">Arc boss</span>' : ''}</div>`;
+const F = [["Kieran", "篝", "fire"], ["Elias", "炎", "fire"], ["Maren", "水", "water"], ["Sora", "雫", "water"], ["Nolan", "波", "water"], ["Gideon", "岩", "water"], ["Romeo", "雷", "thunder"], ["Inki", "稲", "thunder"], ["Faye", "風", "wind"], ["Kazz", "颯", "wind"], ["Arashi", "嵐", "wind"], ["Tessa", "紡", "fire"], ["Yuri", "吉", "water"], ["Damon", "閻", "fire"], ["Bruce", "炭", "fire"], ["Flowe", "翠", "water"], ["Marq", "雷", "thunder"], ["Qwik", "羽", "wind"], ["Reeko", "盗", "wind"], ["Lina", "白", "water"]];
+const card = ([n, k, e, boss]) => `<div class="card s" style="--c:${EL[e][1]};padding:14px"><span class="k" style="font-size:34px" aria-hidden="true">${k}</span><h4>${esc(n)}</h4><span class="tag">${EL[e][0]}</span>${boss ? '<span class="tag">Arc boss</span>' : ''}</div>`;
 put('fighter-list', F.map(card).join('') +
-  '<div class="card s"><h4>Your ninja</h4><p>Bring your own ninja, in your own look, with the jutsu you’ve slotted.</p></div>');
+  '<div class="card s"><h4>Your ninja</h4><p>Bring your own ninja, in your own look, with the jutsu you’ve slotted and the fighting type you pick in Match options. Your bare hands use the same type in raids. Not online: there everyone plays one of the fighters above.</p></div>');
 if (window.ARCS) {
   document.getElementById('arc-fighters').hidden = false;
   put('arc-fighters', '<h3>Story arc fighters</h3><p class="lead">Beat them in their arc to add them to your roster. The arcs begin with quests from chapter 4 on.</p>'
-    + window.ARCS.fighters.map((a) => `<h4 style="margin:26px 0 12px;font-size:19px">${esc(a.arc)} <span class="muted">· chapter ${a.chapter}</span></h4><div class="grid">${a.list.map(card).join('')}</div>`).join(''));
+    + window.ARCS.fighters.map((a) => `<h4 style="margin:26px 0 12px;font-size:19px">${esc(a.arc)} <span class="muted">· chapter ${a.chapter}</span></h4><div class="grid tight">${a.list.map(card).join('')}</div>`).join(''));
 }
 }
 </script>
